@@ -1,6 +1,306 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "repos": {
+    "0xSero/anthropic-gdpr-toolkit": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "aishwaryanr/awesome-generative-ai-guide": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "AlibabaResearch/SparkDiffusion": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "aliumutidiz/frame-rust": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "AryaBandhu/jiwa": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "Atharvsinh-codez/REA-Web": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "awesome-foss/awesome-sysadmin": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "bharinosha/stock-market": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "bharinosha/stock-research": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "binkljinokef/tesla-stock": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "biomklfasery/stock-market-news": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "bojieli/ai-agent-book": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "cloudspannerecosystem/spannercg": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "corpdock-ai/corpdock": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "facebookresearch/DeFormer": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "Fosowl/agenticSeek": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "getcheap-dev/get-cheap-ai": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "getcheap-dev/get-cheap-claude": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "getcheap-dev/get-cheap-gpt": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "githubnext/pdd-kit": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "jamiepine/voicebox": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "joranemla/tradingview": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "khang99kl/dow-jones": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "LEXUGE/robotic": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "liquidslr/leetcode-company-wise-problems": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "lxgw/LxgwWenKai": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "meta-models/muse-inference": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "MiG-NJU/MiniSkydive": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "MonitorControl/MonitorControl": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "pascalorg/editor": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "picogeeks/blip": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "pmndrs/react-spring": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "RainSanctify/claude-fable-5-2": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "recharts/recharts": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "redis/redis": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "refined-github/refined-github": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "reflex-dev/reflex": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "remix-run/react-router": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "remix-run/remix": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "requarks/wiki": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "ripienaar/free-for-dev": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "roboflow/supervision": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "soci-art/3uFPSync-iOS": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "stanlll-cloud/zhiyan-pdf": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "stencil-hq/tern": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "stuible/disbar": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "styled-components/styled-components": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "Sudhendra/pretrain-index": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "tashfeenahmed/freellmapi": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "TauricResearch/TradingAgents": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "Tencent/WeKnora": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "thedotmack/claude-mem": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "tiestorekeeperclient/Lossless-Scaling-Desktop": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "toeverything/AFFiNE": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "torvalds/linux": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "tw93/Mole": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "ultraworkers/claw-code": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "usestrix/strix": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "vercel-labs/agent-browser": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "vercel-labs/agent-desktop": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "vercel-labs/skills": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "virgiliojr94/book-to-skill": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "vorssaint/vorssaint-utils": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "vunokfertoas/ai-stocks": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "yetone/magpie": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "yewstack/yew": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "yikart/AiToEarn": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "youhunwl/TVAPP": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "yt-dlp/yt-dlp": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "Yuan1z0825/nature-skills": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "yyexee/nasdaq": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "zeeekh35k/nvidia-stock": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
+    "ZhuLinsen/daily_stock_analysis": {
+      "first_seen": "2026-12-21",
+      "last_in_top200": null
+    },
     "0xSero/claude-exit": {
       "first_seen": "2026-12-20",
       "last_in_top200": null
@@ -11700,306 +12000,6 @@
     "reactive-resume/reactive-resume": {
       "first_seen": "2026-11-23",
       "last_in_top200": null
-    },
-    "ReactiveX/RxJava": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "readest/readest": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "realbranch418/on1-photo-raw-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "realdody/americas-recomp": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": "2026-11-23"
-    },
-    "Redwannn/avid-media-composer": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rehmanbugti123/easeus-partition-master": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "remotion-dev/remotion": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "replit/datacat": {
-      "first_seen": "2026-11-20",
-      "last_in_top200": "2026-11-23"
-    },
-    "repoonline90/vegas-pro-20-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "repoquiet21/unreal-launcher-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "Roagu1lar/autodesk-fusion-360-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "roblox-scripter-hacker/mgshdfix-visual-mod": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rockcode55/keyscape-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rockford007/xyplorer-file-manager": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rodr1guezandrew356/berlin-strings-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rodrigodesai/fabfilter-pro-mb-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rohitg00/ai-engineering-from-scratch": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "RokonX/catia-cad": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rosario28enmanuel-cpu/anydesk-remote-desktop": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "router-for-me/CLIProxyAPI": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "RoutineMiku/apkstart": {
-      "first_seen": "2026-11-14",
-      "last_in_top200": "2026-11-23"
-    },
-    "rtk-ai/rtk": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "ruiz1341/gitkraken-pro-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "ruslaya/jetbrains-pycharm-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rustdesk/rustdesk": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "s1dashu/quiet-md": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "s4ndseadev/after-effects-2026-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sadiqameen2005-pixel/display-fusion": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "Samer2219/instagram-liker-bot": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "samiirnor0-arch/clion-ide": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "samir-cai/nitro-pro-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "samir7427/nitro-pro-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sarswaabhimanyu-crypto/dvd-creator": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "Scottmauricio/indesign-cc-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "SELAMUMESHESHA/dxo-photolab-10": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "serhii-londar/open-source-mac-os-apps": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "serkanellis/affinity-designer-2-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "serkanellis/spire-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sgbbag8-sys/aomei-backupper": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "shabihabbas/patreon-viewer": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "Shellsmall/mathway-premium-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sherlock-project/sherlock": {
-      "first_seen": "2026-11-10",
-      "last_in_top200": "2026-11-23"
-    },
-    "Shortproxy2007/fabfilter-pro-l-2-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "shyammukherjee/wolfram-alpha-pro-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "siddharthfreitas/native-instruments-kontakt-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "siliconjungle/shapeshift-labs-ink-studio": {
-      "first_seen": "2026-11-18",
-      "last_in_top200": "2026-11-23"
-    },
-    "simplexai-labs/linger": {
-      "first_seen": "2026-11-16",
-      "last_in_top200": "2026-11-23"
-    },
-    "sloweastlab1987/wise-care-365-pro-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "SmallLab2002/iobit-driver-booster-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "Snow-clienT-best1/microsoft-excel-vcardconverter-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "snpandeylicidgp-tech/voicemod-pro": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sogeriroad-pixel/rufus-usb-formatter": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sohail-ahmed-26/uttorent-torrent-manager": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "solidjs/solid": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "Speedydx/delta-force-trainer": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sshkeda/minecraft-server-on-orange-cloud": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "SSP221/designcenter-nx": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "stevens-katherine04/descript-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "Stirling-Tools/Stirling-PDF": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "stonelogic2002/cursor-pro-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "storytold/artcraft": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "storytold/craft-anything": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "storytold/photocraft": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "SujeetSutar/fishing-planet-enhancer": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sukhwinder776/phantom-blade-zero-trainer": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sunface/rust-course": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sunilgroup/nvidia-broadcast-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "surendramahanty/multiaccountmanager": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sureshalekseev/chaos-v-ray-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "suryacode04/jasper-ai-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sveltejs/svelte": {
-      "first_seen": "2026-11-21",
-      "last_in_top200": "2026-11-23"
-    },
-    "sxyazi/yazi": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "sybil-solutions/inference-optimisation-skill": {
-      "first_seen": "2026-11-18",
-      "last_in_top200": "2026-11-23"
-    },
-    "t8y2/dbx": {
-      "first_seen": "2026-11-21",
-      "last_in_top200": "2026-11-23"
-    },
-    "t8y2/motty": {
-      "first_seen": "2026-11-21",
-      "last_in_top200": "2026-11-23"
     }
   }
 }
