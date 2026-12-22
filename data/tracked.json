@@ -1,6 +1,262 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "repos": {
+    "21ar/open-ui": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "3merillon/mote": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "AFK-in-RL/tsubasa": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "Anuken/Mindustry": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "bharinosha/t3code": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "binkljinokef/rea": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "biomklfasery/decepticon": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "cicinauramaya/NemesIIS-Mitigation": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "codecrafters-io/build-your-own-x": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "codejunkie99/zerochrome": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "colonelpanic8/freefall": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "DASungta/mannequin-master": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "DataExpert-io/data-engineer-handbook": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "DovAmir/awesome-design-patterns": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "elder-plinius/CL4R1T4S": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "getredash/redash": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "gmidave/ai-motion-studio": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "hashicorp/vault": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "JoasASantos/artex-arsenal-kit": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "joranemla/tailremote": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "joshkim456/visi": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "joshuaswarren/neuralsplice": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "kdrcoding/bmw-headunit-carplay": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "khang99kl/orca": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "math-fournity/jailbreaks": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "MisterBooo/LeetCodeAnimation": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "movekit-dev/exercise-database": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "n8n-io/werk": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "nektos/act": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "NoizAI/AuraWorld": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "nvim-lua/kickstart.nvim": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "nyomisellers/VMware-vCenter-Converter": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "openai/jillclimb": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "Piwqust/BoltTorrent": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "qybaihe/skyphone": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "ReactiveX/RxJava": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "readest/readest": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "remotion-dev/remotion": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "restic/restic": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "rohitg00/ai-engineering-from-scratch": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "router-for-me/CLIProxyAPI": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "rtk-ai/rtk": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "rustdesk/rustdesk": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "RustJX/rustjx": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "serhii-londar/open-source-mac-os-apps": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "ShareX/ShareX": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "shellus/phonelink": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "sherlock-project/sherlock": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "solidjs/solid": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "Stirling-Tools/Stirling-PDF": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "storytold/artcraft": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "storytold/craft-anything": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "storytold/photocraft": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "sveltejs/svelte": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "sxyazi/yazi": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "t8y2/dbx": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "the1812/Bilibili-Evolved": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "TheAlgorithms/Python": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "voice-cursor/open-voice-cursor": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "vunokfertoas/artex": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "whstudio123/ChipCell": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "Yourkaikai/Melos": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "yyexee/dsh-go": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
+    "zeeekh35k/skills": {
+      "first_seen": "2026-12-22",
+      "last_in_top200": null
+    },
     "0xSero/anthropic-gdpr-toolkit": {
       "first_seen": "2026-12-21",
       "last_in_top200": null
@@ -11742,262 +11998,6 @@
       "last_in_top200": null
     },
     "preactjs/preact": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "Predidit/Kazumi": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": "2026-11-23"
-    },
-    "PrefectHQ/fastmcp": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "Prefrontal-AI/latent-sparse-attention": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "prettier/prettier": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "pricejing1995/acronis-true-image-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "prisma/orm": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "Priyac2003/microsoft-project-plan-3-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "projectdiscovery/nuclei": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "prometheus/prometheus": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "promptfoo/promptfoo": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "protocolbuffers/protobuf": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "psf/black": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "public-apis/public-apis": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": "2026-11-23"
-    },
-    "pulumi/pulumi": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "punkpeye/awesome-mcp-servers": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "puppeteer/puppeteer": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "purvprajapati2504-design/premiere-pro-video-editor": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "pusparajpaudel155/aion-2-trainer-tool": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "pydantic/pydantic": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "pyenv/pyenv": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "python-poetry/poetry": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "python-telegram-bot/python-telegram-bot": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "python/cpython": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "pytorch/pytorch": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "qarmin/czkawka": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "qbittorrent/qBittorrent": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "qdrant/qdrant": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "qiaoranlaodou-cpu/your-next-point": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "QL-Win/QuickLook": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "quacat748-droid/graduation-thesis-ai": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "QuantMLResearch/quant-handbook": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "QuantumNous/new-api": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "quasarframework/quasar": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "QwenLM/qwen-code": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "qybaihe/bla": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": "2026-11-23"
-    },
-    "R0Y00/Xbox2Windows": {
-      "first_seen": "2026-11-22",
-      "last_in_top200": "2026-11-23"
-    },
-    "rafaelnowak/onlyoffice-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rafiiiakmall-cpu/aida-64-extreme": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rahul9350125/photo-commander": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rails/rails": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "RainBowLuoCS/Gamer": {
-      "first_seen": "2026-11-18",
-      "last_in_top200": "2026-11-23"
-    },
-    "Rakeshmedia6/edius-pro-11-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "ramenvr/autopilot": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "ranaroussi/yfinance": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rancher/rancher": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "RandomHomelseman/cubase-studio": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "randy-barnes/davinci-fusion-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "RanggaCasper/MostWanted-Android": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "raniaapp/v-ray-for-rhino-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rapid7/metasploit-framework": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rasbt/LLMs-from-scratch": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "ravencaio/tlou-remastered-pc": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "ravi36/superior-drummer-3-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "ravi36/valhalla-vintage-verb-win": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "ray-project/ray": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "raylee-ai/lancer": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "raysan5/raylib": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rcgaming265-afk/claude-prompt-studio": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rclone/rclone": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "rddmwmddr/android-ad-cleaner": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": "2026-11-23"
-    },
-    "react-hook-form/react-hook-form": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "react/react": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "react/react-native": {
-      "first_seen": "2026-11-23",
-      "last_in_top200": null
-    },
-    "reactive-resume/reactive-resume": {
       "first_seen": "2026-11-23",
       "last_in_top200": null
     }
