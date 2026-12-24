@@ -1,42 +1,11 @@
 {
-  "date": "2026-12-22",
-  "generated": "2026-12-23T08:21:52.556Z",
+  "date": "2026-12-23",
+  "generated": "2026-12-24T08:21:29.914Z",
   "license": "Data is free to use. A link back to RepoWeekly is appreciated.",
   "window_days": 2,
   "items": [
     {
       "rank": 1,
-      "full_name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "language": "Python",
-      "topics": [],
-      "license": null,
-      "stars_total": 2997,
-      "gained_2d": 2997,
-      "gained_prev_2d": 0,
-      "age_days": 1,
-      "days": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "daily_gains": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        750,
-        2247
-      ]
-    },
-    {
-      "rank": 2,
       "full_name": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
       "description": "A stupidly fast language for building anything.",
@@ -50,282 +19,93 @@
         "systems-programming"
       ],
       "license": "MIT",
-      "stars_total": 4961,
-      "gained_2d": 2219,
-      "gained_prev_2d": 237,
-      "age_days": 10,
+      "stars_total": 8105,
+      "gained_2d": 5298,
+      "gained_prev_2d": 217,
+      "age_days": 11,
       "days": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "daily_gains": [
-        124,
         119,
         92,
         85,
         152,
         65,
-        2154
+        2154,
+        3144
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "language": "Python",
+      "topics": [],
+      "license": null,
+      "stars_total": 3842,
+      "gained_2d": 3092,
+      "gained_prev_2d": 750,
+      "age_days": 2,
+      "days": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "daily_gains": [
+        0,
+        0,
+        0,
+        0,
+        750,
+        2247,
+        845
       ]
     },
     {
       "rank": 3,
-      "full_name": "cloudspannerecosystem/spannercg",
-      "url": "https://github.com/cloudspannerecosystem/spannercg",
-      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
-      "language": "TypeScript",
-      "topics": [
-        "code-graph",
-        "code-graphs",
-        "spanner-graph"
-      ],
+      "full_name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "language": "Swift",
+      "topics": [],
       "license": "MIT",
-      "stars_total": 2658,
-      "gained_2d": 2164,
+      "stars_total": 2268,
+      "gained_2d": 1798,
       "gained_prev_2d": 0,
-      "age_days": 22,
+      "age_days": 4,
       "days": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "daily_gains": [
         0,
         0,
+        470,
         0,
         0,
         0,
-        1113,
-        1051
+        1798
       ]
     },
     {
       "rank": 4,
-      "full_name": "Lemxy/WinRust",
-      "url": "https://github.com/HuhDept/WinRust",
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-      "language": "Rust",
-      "topics": [],
-      "license": "Apache-2.0",
-      "stars_total": 9452,
-      "gained_2d": 2073,
-      "gained_prev_2d": 889,
-      "age_days": 35,
-      "days": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "daily_gains": [
-        194,
-        245,
-        405,
-        430,
-        459,
-        648,
-        1425
-      ]
-    },
-    {
-      "rank": 5,
-      "full_name": "ruvnet/RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "language": "Rust",
-      "topics": [
-        "claude",
-        "claude-code",
-        "esp32",
-        "firmware",
-        "home-assistant",
-        "home-automation",
-        "iot",
-        "mcp",
-        "monitoring",
-        "networking",
-        "pose-estimation",
-        "react",
-        "rf",
-        "self-learning",
-        "spatial-intelligence",
-        "typescript",
-        "webassembly",
-        "wifi",
-        "wifi-security"
-      ],
-      "license": "MIT",
-      "stars_total": 109881,
-      "gained_2d": 1964,
-      "gained_prev_2d": 237,
-      "age_days": 563,
-      "days": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "daily_gains": [
-        68,
-        80,
-        0,
-        140,
-        97,
-        1127,
-        837
-      ]
-    },
-    {
-      "rank": 6,
-      "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "language": "C++",
-      "topics": [],
-      "license": "Other",
-      "stars_total": 3429,
-      "gained_2d": 1797,
-      "gained_prev_2d": 0,
-      "age_days": 6,
-      "days": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "daily_gains": [
-        1632,
-        0,
-        0,
-        0,
-        0,
-        1445,
-        352
-      ]
-    },
-    {
-      "rank": 7,
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "topics": [
-        "ai-skills",
-        "antigravity",
-        "claude",
-        "claude-code",
-        "codex",
-        "command-line",
-        "copilot",
-        "cursor-ai",
-        "html5",
-        "kiro",
-        "landing-page",
-        "mobile-ui",
-        "qoder",
-        "react",
-        "tailwindcss",
-        "trae",
-        "ui-design",
-        "uikit",
-        "windsurf-ai"
-      ],
-      "license": "MIT",
-      "stars_total": 167744,
-      "gained_2d": 1535,
-      "gained_prev_2d": 760,
-      "age_days": 387,
-      "days": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "daily_gains": [
-        346,
-        398,
-        333,
-        352,
-        408,
-        402,
-        1133
-      ]
-    },
-    {
-      "rank": 8,
-      "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
-      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-      "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
-      "language": "Python",
-      "topics": [
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-girl",
-        "ai-waifu",
-        "aigirl",
-        "anime-downloader",
-        "anime-streaming",
-        "anime-tv",
-        "chatbots",
-        "desnude-ia",
-        "free-video-generator",
-        "gogoanime",
-        "hanime-api",
-        "manga",
-        "mangareader",
-        "qwen-uncensored",
-        "rule34",
-        "rule34xxx",
-        "uncensored-ai-chat",
-        "xxx"
-      ],
-      "license": "MIT",
-      "stars_total": 2238,
-      "gained_2d": 1324,
-      "gained_prev_2d": 469,
-      "age_days": 5,
-      "days": [
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22"
-      ],
-      "daily_gains": [
-        0,
-        445,
-        0,
-        0,
-        469,
-        1314,
-        10
-      ]
-    },
-    {
-      "rank": 9,
       "full_name": "hacksider/Deep-Live-Cam",
       "url": "https://github.com/hacksider/Deep-Live-Cam",
       "description": "real time face swap and one-click video deepfake with only a single image",
@@ -351,49 +131,91 @@
         "webcamera"
       ],
       "license": "AGPL-3.0",
-      "stars_total": 101005,
-      "gained_2d": 1190,
-      "gained_prev_2d": 159,
-      "age_days": 1185,
+      "stars_total": 101550,
+      "gained_2d": 1307,
+      "gained_prev_2d": 561,
+      "age_days": 1186,
       "days": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "daily_gains": [
-        28,
         30,
         18,
         26,
         133,
         428,
-        762
+        762,
+        545
       ]
     },
     {
-      "rank": 10,
-      "full_name": "whstudio123/ChipCell",
-      "url": "https://github.com/whstudio123/ChipCell",
-      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-      "language": "C",
+      "rank": 5,
+      "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "language": "Python",
       "topics": [],
-      "license": "GPL-3.0",
-      "stars_total": 987,
-      "gained_2d": 987,
+      "license": "Apache-2.0",
+      "stars_total": 1833,
+      "gained_2d": 1077,
       "gained_prev_2d": 0,
-      "age_days": 1,
+      "age_days": 5,
       "days": [
-        "2026-12-16",
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "daily_gains": [
+        0,
+        756,
+        0,
+        0,
+        0,
+        0,
+        1077
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "khang99kl/ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "language": "Python",
+      "topics": [
+        "ai-pentest",
+        "ai-security",
+        "cli",
+        "owasp",
+        "penetration-testing",
+        "python",
+        "security-audit",
+        "security-tools",
+        "vulnerability-scanner",
+        "web-security"
+      ],
+      "license": "Other",
+      "stars_total": 833,
+      "gained_2d": 833,
+      "gained_prev_2d": 0,
+      "age_days": 1,
+      "days": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
       ],
       "daily_gains": [
         0,
@@ -401,8 +223,155 @@
         0,
         0,
         0,
-        778,
-        209
+        833,
+        0
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "license": "Apache-2.0",
+      "stars_total": 60571,
+      "gained_2d": 796,
+      "gained_prev_2d": 87,
+      "age_days": 219,
+      "days": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "daily_gains": [
+        52,
+        41,
+        41,
+        40,
+        47,
+        371,
+        425
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "IA-pour-adultes/ai-best-video-tool",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "language": null,
+      "topics": [
+        "ai-image-generator-free",
+        "uncensored-ai-image-video-generator"
+      ],
+      "license": null,
+      "stars_total": 1938,
+      "gained_2d": 702,
+      "gained_prev_2d": 244,
+      "age_days": 9,
+      "days": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "daily_gains": [
+        196,
+        473,
+        99,
+        244,
+        0,
+        702,
+        0
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "anthropics/crypto-notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "description": null,
+      "language": "Lean",
+      "topics": [],
+      "license": "CC0-1.0",
+      "stars_total": 1969,
+      "gained_2d": 690,
+      "gained_prev_2d": 0,
+      "age_days": 20,
+      "days": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "daily_gains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        690
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "pepedd864/open-remote",
+      "url": "https://github.com/pepedd864/open-remote",
+      "description": "OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-free LAN pairing and self-hosting.",
+      "language": "Dart",
+      "topics": [
+        "android",
+        "cross-platform",
+        "flutter",
+        "golang",
+        "ios",
+        "linux",
+        "macos",
+        "remote-control",
+        "remote-desktop",
+        "self-hosted",
+        "web",
+        "windows"
+      ],
+      "license": "GPL-3.0",
+      "stars_total": 986,
+      "gained_2d": 643,
+      "gained_prev_2d": 0,
+      "age_days": 22,
+      "days": [
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "daily_gains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        643
       ]
     }
   ]

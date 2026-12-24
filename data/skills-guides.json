@@ -217,8 +217,8 @@
   },
   "DenisSergeevitch/ex-ussr-kinship-research": {
     "v": 4,
-    "pushed_at": "2026-11-15T21:43:12Z",
-    "sha": "0acb88bf1eab508b77c43f156cff33234597c3ea",
+    "pushed_at": "2026-12-24T01:37:52Z",
+    "sha": "5728a74afb8fcf58e24e3198354eb9ef9f66fbde",
     "compat": {
       "claude": {
         "status": "ready",
@@ -262,18 +262,18 @@
       }
     },
     "files": {
-      "total": 92,
+      "total": 207,
       "scripts": [
+        ".github/scripts/complexity_report.py",
         "scripts/audit_evidence.py",
         "scripts/build_pdf.py",
+        "scripts/build_register_db.py",
         "scripts/check_gedcom.py",
-        "scripts/familysearch.py",
-        "scripts/familysearch_browser.py",
-        "scripts/gwar.py",
-        "scripts/hash_artifact.py",
-        "scripts/init_case.py"
+        "scripts/coverage_checklist.py",
+        "scripts/coverage_view.py",
+        "scripts/familysearch.py"
       ],
-      "script_count": 18
+      "script_count": 48
     },
     "repo": "ex-ussr-kinship-research",
     "skill": "ex-ussr-kinship-research",
@@ -285,7 +285,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent claude-code --scope user --pin 0acb88bf1eab508b77c43f156cff33234597c3ea"
+            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent claude-code --scope user --pin 5728a74afb8fcf58e24e3198354eb9ef9f66fbde"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -295,7 +295,7 @@
           {
             "title": "Copy it yourself into ~/.claude/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 0acb88bf1eab508b77c43f156cff33234597c3ea\nmkdir -p ~/.claude/skills\ncp -r skill-src ~/.claude/skills/ex-ussr-kinship-research && rm -rf ~/.claude/skills/ex-ussr-kinship-research/.git"
+            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 5728a74afb8fcf58e24e3198354eb9ef9f66fbde\nmkdir -p ~/.claude/skills\ncp -r skill-src ~/.claude/skills/ex-ussr-kinship-research && rm -rf ~/.claude/skills/ex-ussr-kinship-research/.git"
           }
         ]
       },
@@ -306,7 +306,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent codex --scope user --pin 0acb88bf1eab508b77c43f156cff33234597c3ea"
+            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent codex --scope user --pin 5728a74afb8fcf58e24e3198354eb9ef9f66fbde"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -316,7 +316,7 @@
           {
             "title": "Copy it yourself into ~/.agents/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 0acb88bf1eab508b77c43f156cff33234597c3ea\nmkdir -p ~/.agents/skills\ncp -r skill-src ~/.agents/skills/ex-ussr-kinship-research && rm -rf ~/.agents/skills/ex-ussr-kinship-research/.git"
+            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 5728a74afb8fcf58e24e3198354eb9ef9f66fbde\nmkdir -p ~/.agents/skills\ncp -r skill-src ~/.agents/skills/ex-ussr-kinship-research && rm -rf ~/.agents/skills/ex-ussr-kinship-research/.git"
           }
         ]
       },
@@ -327,7 +327,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent cursor --scope user --pin 0acb88bf1eab508b77c43f156cff33234597c3ea"
+            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent cursor --scope user --pin 5728a74afb8fcf58e24e3198354eb9ef9f66fbde"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -337,7 +337,7 @@
           {
             "title": "Copy it yourself into ~/.cursor/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 0acb88bf1eab508b77c43f156cff33234597c3ea\nmkdir -p ~/.cursor/skills\ncp -r skill-src ~/.cursor/skills/ex-ussr-kinship-research && rm -rf ~/.cursor/skills/ex-ussr-kinship-research/.git"
+            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 5728a74afb8fcf58e24e3198354eb9ef9f66fbde\nmkdir -p ~/.cursor/skills\ncp -r skill-src ~/.cursor/skills/ex-ussr-kinship-research && rm -rf ~/.cursor/skills/ex-ussr-kinship-research/.git"
           }
         ]
       },
@@ -348,7 +348,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent github-copilot --scope user --pin 0acb88bf1eab508b77c43f156cff33234597c3ea"
+            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent github-copilot --scope user --pin 5728a74afb8fcf58e24e3198354eb9ef9f66fbde"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -358,7 +358,7 @@
           {
             "title": "Copy it yourself into ~/.copilot/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 0acb88bf1eab508b77c43f156cff33234597c3ea\nmkdir -p ~/.copilot/skills\ncp -r skill-src ~/.copilot/skills/ex-ussr-kinship-research && rm -rf ~/.copilot/skills/ex-ussr-kinship-research/.git"
+            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 5728a74afb8fcf58e24e3198354eb9ef9f66fbde\nmkdir -p ~/.copilot/skills\ncp -r skill-src ~/.copilot/skills/ex-ussr-kinship-research && rm -rf ~/.copilot/skills/ex-ussr-kinship-research/.git"
           }
         ]
       },
@@ -374,7 +374,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent gemini-cli --scope user --pin 0acb88bf1eab508b77c43f156cff33234597c3ea"
+            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent gemini-cli --scope user --pin 5728a74afb8fcf58e24e3198354eb9ef9f66fbde"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -384,7 +384,7 @@
           {
             "title": "Copy it yourself into ~/.gemini/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 0acb88bf1eab508b77c43f156cff33234597c3ea\nmkdir -p ~/.gemini/skills\ncp -r skill-src ~/.gemini/skills/ex-ussr-kinship-research && rm -rf ~/.gemini/skills/ex-ussr-kinship-research/.git"
+            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 5728a74afb8fcf58e24e3198354eb9ef9f66fbde\nmkdir -p ~/.gemini/skills\ncp -r skill-src ~/.gemini/skills/ex-ussr-kinship-research && rm -rf ~/.gemini/skills/ex-ussr-kinship-research/.git"
           }
         ]
       },
@@ -395,7 +395,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent opencode --scope user --pin 0acb88bf1eab508b77c43f156cff33234597c3ea"
+            "code": "gh skill install DenisSergeevitch/ex-ussr-kinship-research ex-ussr-kinship-research --agent opencode --scope user --pin 5728a74afb8fcf58e24e3198354eb9ef9f66fbde"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -405,7 +405,7 @@
           {
             "title": "Copy it yourself into ~/.config/opencode/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 0acb88bf1eab508b77c43f156cff33234597c3ea\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src ~/.config/opencode/skills/ex-ussr-kinship-research && rm -rf ~/.config/opencode/skills/ex-ussr-kinship-research/.git"
+            "code": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research.git skill-src\ngit -C skill-src checkout 5728a74afb8fcf58e24e3198354eb9ef9f66fbde\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src ~/.config/opencode/skills/ex-ussr-kinship-research && rm -rf ~/.config/opencode/skills/ex-ussr-kinship-research/.git"
           }
         ]
       },
@@ -6130,8 +6130,8 @@
   },
   "Misakago/langcore-live2d-studio": {
     "v": 4,
-    "pushed_at": "2026-12-23T07:12:36Z",
-    "sha": "159cac39fdd8d7ac5c40c0141e9b975b2499dd0e",
+    "pushed_at": "2026-12-24T08:22:58Z",
+    "sha": "5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548",
     "compat": {
       "claude": {
         "status": "ready",
@@ -6189,7 +6189,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent claude-code --scope user --pin 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e"
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent claude-code --scope user --pin 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -6199,7 +6199,7 @@
           {
             "title": "Copy it yourself into ~/.claude/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e\nmkdir -p ~/.claude/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.claude/skills/nb3-live2d-studio"
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548\nmkdir -p ~/.claude/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.claude/skills/nb3-live2d-studio"
           }
         ]
       },
@@ -6210,7 +6210,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent codex --scope user --pin 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e"
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent codex --scope user --pin 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -6220,7 +6220,7 @@
           {
             "title": "Copy it yourself into ~/.agents/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e\nmkdir -p ~/.agents/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.agents/skills/nb3-live2d-studio"
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548\nmkdir -p ~/.agents/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.agents/skills/nb3-live2d-studio"
           }
         ]
       },
@@ -6231,7 +6231,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent cursor --scope user --pin 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e"
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent cursor --scope user --pin 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -6241,7 +6241,7 @@
           {
             "title": "Copy it yourself into ~/.cursor/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e\nmkdir -p ~/.cursor/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.cursor/skills/nb3-live2d-studio"
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548\nmkdir -p ~/.cursor/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.cursor/skills/nb3-live2d-studio"
           }
         ]
       },
@@ -6252,7 +6252,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent github-copilot --scope user --pin 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e"
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent github-copilot --scope user --pin 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -6262,7 +6262,7 @@
           {
             "title": "Copy it yourself into ~/.copilot/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e\nmkdir -p ~/.copilot/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.copilot/skills/nb3-live2d-studio"
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548\nmkdir -p ~/.copilot/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.copilot/skills/nb3-live2d-studio"
           }
         ]
       },
@@ -6278,7 +6278,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent gemini-cli --scope user --pin 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e"
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent gemini-cli --scope user --pin 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -6288,7 +6288,7 @@
           {
             "title": "Copy it yourself into ~/.gemini/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e\nmkdir -p ~/.gemini/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.gemini/skills/nb3-live2d-studio"
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548\nmkdir -p ~/.gemini/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.gemini/skills/nb3-live2d-studio"
           }
         ]
       },
@@ -6299,7 +6299,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent opencode --scope user --pin 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e"
+            "code": "gh skill install Misakago/langcore-live2d-studio nb3-live2d-studio --agent opencode --scope user --pin 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -6309,7 +6309,7 @@
           {
             "title": "Copy it yourself into ~/.config/opencode/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 159cac39fdd8d7ac5c40c0141e9b975b2499dd0e\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.config/opencode/skills/nb3-live2d-studio"
+            "code": "git clone https://github.com/Misakago/langcore-live2d-studio.git skill-src\ngit -C skill-src checkout 5ccc5ae0ec1fb0c63f6d7e48b34b48d620fb5548\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/.agents/skills/nb3-live2d-studio ~/.config/opencode/skills/nb3-live2d-studio"
           }
         ]
       },
@@ -8000,8 +8000,8 @@
   },
   "Aaryan1524/Visualize": {
     "v": 4,
-    "pushed_at": "2026-12-23T05:33:34Z",
-    "sha": "8d0da06759516b78f17a7d9ae924edd2bf59d807",
+    "pushed_at": "2026-12-24T07:21:54Z",
+    "sha": "63f02bc318a1d1a9b0b7893b38456b8559bf2fa2",
     "compat": {
       "claude": {
         "status": "ready",
@@ -8049,7 +8049,7 @@
       }
     },
     "files": {
-      "total": 749,
+      "total": 757,
       "scripts": [
         "domains/gear-pair/cases.mjs",
         "domains/index.mjs",
@@ -8060,7 +8060,7 @@
         "domains/schwarzschild/cases.mjs",
         "domains/turbofan-split/cases.mjs"
       ],
-      "script_count": 473
+      "script_count": 480
     },
     "repo": "Visualize",
     "skill": "Visualize",
@@ -8072,7 +8072,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Aaryan1524/Visualize Visualize --agent claude-code --scope user --pin 8d0da06759516b78f17a7d9ae924edd2bf59d807"
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent claude-code --scope user --pin 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8082,7 +8082,7 @@
           {
             "title": "Copy it yourself into ~/.claude/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 8d0da06759516b78f17a7d9ae924edd2bf59d807\nmkdir -p ~/.claude/skills\ncp -r skill-src ~/.claude/skills/Visualize && rm -rf ~/.claude/skills/Visualize/.git"
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2\nmkdir -p ~/.claude/skills\ncp -r skill-src ~/.claude/skills/Visualize && rm -rf ~/.claude/skills/Visualize/.git"
           }
         ]
       },
@@ -8093,7 +8093,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Aaryan1524/Visualize Visualize --agent codex --scope user --pin 8d0da06759516b78f17a7d9ae924edd2bf59d807"
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent codex --scope user --pin 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8103,7 +8103,7 @@
           {
             "title": "Copy it yourself into ~/.agents/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 8d0da06759516b78f17a7d9ae924edd2bf59d807\nmkdir -p ~/.agents/skills\ncp -r skill-src ~/.agents/skills/Visualize && rm -rf ~/.agents/skills/Visualize/.git"
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2\nmkdir -p ~/.agents/skills\ncp -r skill-src ~/.agents/skills/Visualize && rm -rf ~/.agents/skills/Visualize/.git"
           }
         ]
       },
@@ -8114,7 +8114,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Aaryan1524/Visualize Visualize --agent cursor --scope user --pin 8d0da06759516b78f17a7d9ae924edd2bf59d807"
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent cursor --scope user --pin 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8124,7 +8124,7 @@
           {
             "title": "Copy it yourself into ~/.cursor/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 8d0da06759516b78f17a7d9ae924edd2bf59d807\nmkdir -p ~/.cursor/skills\ncp -r skill-src ~/.cursor/skills/Visualize && rm -rf ~/.cursor/skills/Visualize/.git"
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2\nmkdir -p ~/.cursor/skills\ncp -r skill-src ~/.cursor/skills/Visualize && rm -rf ~/.cursor/skills/Visualize/.git"
           }
         ]
       },
@@ -8135,7 +8135,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Aaryan1524/Visualize Visualize --agent github-copilot --scope user --pin 8d0da06759516b78f17a7d9ae924edd2bf59d807"
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent github-copilot --scope user --pin 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8145,7 +8145,7 @@
           {
             "title": "Copy it yourself into ~/.copilot/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 8d0da06759516b78f17a7d9ae924edd2bf59d807\nmkdir -p ~/.copilot/skills\ncp -r skill-src ~/.copilot/skills/Visualize && rm -rf ~/.copilot/skills/Visualize/.git"
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2\nmkdir -p ~/.copilot/skills\ncp -r skill-src ~/.copilot/skills/Visualize && rm -rf ~/.copilot/skills/Visualize/.git"
           }
         ]
       },
@@ -8161,7 +8161,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Aaryan1524/Visualize Visualize --agent gemini-cli --scope user --pin 8d0da06759516b78f17a7d9ae924edd2bf59d807"
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent gemini-cli --scope user --pin 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8171,7 +8171,7 @@
           {
             "title": "Copy it yourself into ~/.gemini/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 8d0da06759516b78f17a7d9ae924edd2bf59d807\nmkdir -p ~/.gemini/skills\ncp -r skill-src ~/.gemini/skills/Visualize && rm -rf ~/.gemini/skills/Visualize/.git"
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2\nmkdir -p ~/.gemini/skills\ncp -r skill-src ~/.gemini/skills/Visualize && rm -rf ~/.gemini/skills/Visualize/.git"
           }
         ]
       },
@@ -8182,7 +8182,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install Aaryan1524/Visualize Visualize --agent opencode --scope user --pin 8d0da06759516b78f17a7d9ae924edd2bf59d807"
+            "code": "gh skill install Aaryan1524/Visualize Visualize --agent opencode --scope user --pin 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8192,7 +8192,7 @@
           {
             "title": "Copy it yourself into ~/.config/opencode/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 8d0da06759516b78f17a7d9ae924edd2bf59d807\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src ~/.config/opencode/skills/Visualize && rm -rf ~/.config/opencode/skills/Visualize/.git"
+            "code": "git clone https://github.com/Aaryan1524/Visualize.git skill-src\ngit -C skill-src checkout 63f02bc318a1d1a9b0b7893b38456b8559bf2fa2\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src ~/.config/opencode/skills/Visualize && rm -rf ~/.config/opencode/skills/Visualize/.git"
           }
         ]
       },
@@ -8250,8 +8250,8 @@
   },
   "kubai087/kubai-icons": {
     "v": 4,
-    "pushed_at": "2026-12-23T07:40:39Z",
-    "sha": "1ea4c652211516537193302a1df04a925a7e4789",
+    "pushed_at": "2026-12-24T06:29:07Z",
+    "sha": "83b14ac642f99a1df22e4da9b98542ab6012ec5d",
     "compat": {
       "claude": {
         "status": "ready",
@@ -8301,7 +8301,7 @@
       }
     },
     "files": {
-      "total": 4078,
+      "total": 4085,
       "scripts": [
         "badges/_disc.js",
         "badges/_slash.js",
@@ -8312,7 +8312,7 @@
         "badges/clock.js",
         "badges/cog.js"
       ],
-      "script_count": 1326
+      "script_count": 1332
     },
     "repo": "kubai-icons",
     "skill": "kubai-icons",
@@ -8324,7 +8324,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
-            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent claude-code --scope user --pin 1ea4c652211516537193302a1df04a925a7e4789"
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent claude-code --scope user --pin 83b14ac642f99a1df22e4da9b98542ab6012ec5d"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8334,7 +8334,7 @@
           {
             "title": "Copy it yourself into ~/.claude/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ea4c652211516537193302a1df04a925a7e4789\nmkdir -p ~/.claude/skills\ncp -r skill-src ~/.claude/skills/kubai-icons && rm -rf ~/.claude/skills/kubai-icons/.git"
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 83b14ac642f99a1df22e4da9b98542ab6012ec5d\nmkdir -p ~/.claude/skills\ncp -r skill-src ~/.claude/skills/kubai-icons && rm -rf ~/.claude/skills/kubai-icons/.git"
           }
         ]
       },
@@ -8345,7 +8345,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
-            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent codex --scope user --pin 1ea4c652211516537193302a1df04a925a7e4789"
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent codex --scope user --pin 83b14ac642f99a1df22e4da9b98542ab6012ec5d"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8355,7 +8355,7 @@
           {
             "title": "Copy it yourself into ~/.agents/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ea4c652211516537193302a1df04a925a7e4789\nmkdir -p ~/.agents/skills\ncp -r skill-src ~/.agents/skills/kubai-icons && rm -rf ~/.agents/skills/kubai-icons/.git"
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 83b14ac642f99a1df22e4da9b98542ab6012ec5d\nmkdir -p ~/.agents/skills\ncp -r skill-src ~/.agents/skills/kubai-icons && rm -rf ~/.agents/skills/kubai-icons/.git"
           }
         ]
       },
@@ -8366,7 +8366,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
-            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent cursor --scope user --pin 1ea4c652211516537193302a1df04a925a7e4789"
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent cursor --scope user --pin 83b14ac642f99a1df22e4da9b98542ab6012ec5d"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8376,7 +8376,7 @@
           {
             "title": "Copy it yourself into ~/.cursor/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ea4c652211516537193302a1df04a925a7e4789\nmkdir -p ~/.cursor/skills\ncp -r skill-src ~/.cursor/skills/kubai-icons && rm -rf ~/.cursor/skills/kubai-icons/.git"
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 83b14ac642f99a1df22e4da9b98542ab6012ec5d\nmkdir -p ~/.cursor/skills\ncp -r skill-src ~/.cursor/skills/kubai-icons && rm -rf ~/.cursor/skills/kubai-icons/.git"
           }
         ]
       },
@@ -8387,7 +8387,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
-            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent github-copilot --scope user --pin 1ea4c652211516537193302a1df04a925a7e4789"
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent github-copilot --scope user --pin 83b14ac642f99a1df22e4da9b98542ab6012ec5d"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8397,7 +8397,7 @@
           {
             "title": "Copy it yourself into ~/.copilot/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ea4c652211516537193302a1df04a925a7e4789\nmkdir -p ~/.copilot/skills\ncp -r skill-src ~/.copilot/skills/kubai-icons && rm -rf ~/.copilot/skills/kubai-icons/.git"
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 83b14ac642f99a1df22e4da9b98542ab6012ec5d\nmkdir -p ~/.copilot/skills\ncp -r skill-src ~/.copilot/skills/kubai-icons && rm -rf ~/.copilot/skills/kubai-icons/.git"
           }
         ]
       },
@@ -8413,7 +8413,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
-            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent gemini-cli --scope user --pin 1ea4c652211516537193302a1df04a925a7e4789"
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent gemini-cli --scope user --pin 83b14ac642f99a1df22e4da9b98542ab6012ec5d"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8423,7 +8423,7 @@
           {
             "title": "Copy it yourself into ~/.gemini/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ea4c652211516537193302a1df04a925a7e4789\nmkdir -p ~/.gemini/skills\ncp -r skill-src ~/.gemini/skills/kubai-icons && rm -rf ~/.gemini/skills/kubai-icons/.git"
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 83b14ac642f99a1df22e4da9b98542ab6012ec5d\nmkdir -p ~/.gemini/skills\ncp -r skill-src ~/.gemini/skills/kubai-icons && rm -rf ~/.gemini/skills/kubai-icons/.git"
           }
         ]
       },
@@ -8434,7 +8434,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs kubai-icons. Use another skill name from the list to install a different one.",
-            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent opencode --scope user --pin 1ea4c652211516537193302a1df04a925a7e4789"
+            "code": "gh skill install kubai087/kubai-icons kubai-icons --agent opencode --scope user --pin 83b14ac642f99a1df22e4da9b98542ab6012ec5d"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -8444,7 +8444,7 @@
           {
             "title": "Copy it yourself into ~/.config/opencode/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 1ea4c652211516537193302a1df04a925a7e4789\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src ~/.config/opencode/skills/kubai-icons && rm -rf ~/.config/opencode/skills/kubai-icons/.git"
+            "code": "git clone https://github.com/kubai087/kubai-icons.git skill-src\ngit -C skill-src checkout 83b14ac642f99a1df22e4da9b98542ab6012ec5d\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src ~/.config/opencode/skills/kubai-icons && rm -rf ~/.config/opencode/skills/kubai-icons/.git"
           }
         ]
       },
@@ -10167,8 +10167,8 @@
   },
   "nexu-io/opentv": {
     "v": 4,
-    "pushed_at": "2026-12-23T08:19:42Z",
-    "sha": "e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149",
+    "pushed_at": "2026-12-24T08:22:38Z",
+    "sha": "32b6e61108c6350b13e1eee09c75d2529854a939",
     "compat": {
       "claude": {
         "status": "ready",
@@ -10212,7 +10212,7 @@
       }
     },
     "files": {
-      "total": 53,
+      "total": 55,
       "scripts": [],
       "script_count": 0
     },
@@ -10226,17 +10226,17 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent claude-code --scope user --pin e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent claude-code --scope user --pin 32b6e61108c6350b13e1eee09c75d2529854a939"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
-            "note": "Installs all 24 skills. Use --skill <name> for one.",
+            "note": "Installs all 25 skills. Use --skill <name> for one.",
             "code": "npx skills add nexu-io/opentv -a claude-code -g --all"
           },
           {
             "title": "Copy it yourself into ~/.claude/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149\nmkdir -p ~/.claude/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.claude/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 32b6e61108c6350b13e1eee09c75d2529854a939\nmkdir -p ~/.claude/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.claude/skills/od-feature-intake"
           }
         ]
       },
@@ -10247,17 +10247,17 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent codex --scope user --pin e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent codex --scope user --pin 32b6e61108c6350b13e1eee09c75d2529854a939"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
-            "note": "Installs all 24 skills. Use --skill <name> for one.",
+            "note": "Installs all 25 skills. Use --skill <name> for one.",
             "code": "npx skills add nexu-io/opentv -a codex -g --all"
           },
           {
             "title": "Copy it yourself into ~/.agents/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149\nmkdir -p ~/.agents/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.agents/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 32b6e61108c6350b13e1eee09c75d2529854a939\nmkdir -p ~/.agents/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.agents/skills/od-feature-intake"
           }
         ]
       },
@@ -10268,17 +10268,17 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent cursor --scope user --pin e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent cursor --scope user --pin 32b6e61108c6350b13e1eee09c75d2529854a939"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
-            "note": "Installs all 24 skills. Use --skill <name> for one.",
+            "note": "Installs all 25 skills. Use --skill <name> for one.",
             "code": "npx skills add nexu-io/opentv -a cursor -g --all"
           },
           {
             "title": "Copy it yourself into ~/.cursor/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149\nmkdir -p ~/.cursor/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.cursor/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 32b6e61108c6350b13e1eee09c75d2529854a939\nmkdir -p ~/.cursor/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.cursor/skills/od-feature-intake"
           }
         ]
       },
@@ -10289,17 +10289,17 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent github-copilot --scope user --pin e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent github-copilot --scope user --pin 32b6e61108c6350b13e1eee09c75d2529854a939"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
-            "note": "Installs all 24 skills. Use --skill <name> for one.",
+            "note": "Installs all 25 skills. Use --skill <name> for one.",
             "code": "npx skills add nexu-io/opentv -a github-copilot -g --all"
           },
           {
             "title": "Copy it yourself into ~/.copilot/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149\nmkdir -p ~/.copilot/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.copilot/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 32b6e61108c6350b13e1eee09c75d2529854a939\nmkdir -p ~/.copilot/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.copilot/skills/od-feature-intake"
           }
         ]
       },
@@ -10315,17 +10315,17 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent gemini-cli --scope user --pin e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent gemini-cli --scope user --pin 32b6e61108c6350b13e1eee09c75d2529854a939"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
-            "note": "Installs all 24 skills. Use --skill <name> for one.",
+            "note": "Installs all 25 skills. Use --skill <name> for one.",
             "code": "npx skills add nexu-io/opentv -a gemini-cli -g --all"
           },
           {
             "title": "Copy it yourself into ~/.gemini/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149\nmkdir -p ~/.gemini/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.gemini/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 32b6e61108c6350b13e1eee09c75d2529854a939\nmkdir -p ~/.gemini/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.gemini/skills/od-feature-intake"
           }
         ]
       },
@@ -10336,17 +10336,17 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent opencode --scope user --pin e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent opencode --scope user --pin 32b6e61108c6350b13e1eee09c75d2529854a939"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
-            "note": "Installs all 24 skills. Use --skill <name> for one.",
+            "note": "Installs all 25 skills. Use --skill <name> for one.",
             "code": "npx skills add nexu-io/opentv -a opencode -g --all"
           },
           {
             "title": "Copy it yourself into ~/.config/opencode/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout e86ddbbbb65907f3a8b1cbc4b8a1e74a02d1e149\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.config/opencode/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 32b6e61108c6350b13e1eee09c75d2529854a939\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.config/opencode/skills/od-feature-intake"
           }
         ]
       },
@@ -10356,7 +10356,7 @@
         "methods": [
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
-            "note": "Installs all 24 skills. Use --skill <name> for one.",
+            "note": "Installs all 25 skills. Use --skill <name> for one.",
             "code": "npx skills add nexu-io/opentv -a windsurf -g --all"
           }
         ]
@@ -10622,6 +10622,524 @@
       "add": "/plugin marketplace add brianlee0113/hire-your-mck",
       "install": [
         "/plugin install hire-your-mck@hire-your-mck"
+      ]
+    }
+  },
+  "everyinfra/seo-skills": {
+    "v": 4,
+    "pushed_at": "2026-12-24T07:22:57Z",
+    "sha": "21ade9eafb2da5dfd88defa358bc649159fbda89",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 1,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 567,
+      "scripts": [
+        "skills/seo-suite/scripts/above_fold.py",
+        "skills/seo-suite/scripts/ai_referral_log.py",
+        "skills/seo-suite/scripts/ai_views.py",
+        "skills/seo-suite/scripts/audit_compare.py",
+        "skills/seo-suite/scripts/backlink_import.py",
+        "skills/seo-suite/scripts/benchmark_report.py",
+        "skills/seo-suite/scripts/bing_wmt.py",
+        "skills/seo-suite/scripts/byo_import.py"
+      ],
+      "script_count": 251
+    },
+    "repo": "seo-skills",
+    "skill": "seo-suite",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent claude-code --scope user --pin 21ade9eafb2da5dfd88defa358bc649159fbda89"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add everyinfra/seo-skills -a claude-code -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 21ade9eafb2da5dfd88defa358bc649159fbda89\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/seo-suite ~/.claude/skills/seo-suite"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent codex --scope user --pin 21ade9eafb2da5dfd88defa358bc649159fbda89"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add everyinfra/seo-skills -a codex -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 21ade9eafb2da5dfd88defa358bc649159fbda89\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/seo-suite ~/.agents/skills/seo-suite"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent cursor --scope user --pin 21ade9eafb2da5dfd88defa358bc649159fbda89"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add everyinfra/seo-skills -a cursor -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 21ade9eafb2da5dfd88defa358bc649159fbda89\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/seo-suite ~/.cursor/skills/seo-suite"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent github-copilot --scope user --pin 21ade9eafb2da5dfd88defa358bc649159fbda89"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add everyinfra/seo-skills -a github-copilot -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 21ade9eafb2da5dfd88defa358bc649159fbda89\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/seo-suite ~/.copilot/skills/seo-suite"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/everyinfra/seo-skills.git --scope user --path skills/seo-suite"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent gemini-cli --scope user --pin 21ade9eafb2da5dfd88defa358bc649159fbda89"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add everyinfra/seo-skills -a gemini-cli -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 21ade9eafb2da5dfd88defa358bc649159fbda89\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/seo-suite ~/.gemini/skills/seo-suite"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": null,
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent opencode --scope user --pin 21ade9eafb2da5dfd88defa358bc649159fbda89"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add everyinfra/seo-skills -a opencode -g"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 21ade9eafb2da5dfd88defa358bc649159fbda89\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/seo-suite ~/.config/opencode/skills/seo-suite"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": null,
+            "code": "npx skills add everyinfra/seo-skills -a windsurf -g"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Install",
+        "steps": [
+          {
+            "text": "Claude Code / ZCode (one line, recommended) — this repo ships plugin manifests (.claude-plugin/, .zcode-plugin/):",
+            "code": "claude plugin marketplace add everyinfra/seo-skills\nclaude plugin install seo-suite@everyinfra-seo-skills",
+            "lang": "bash"
+          }
+        ]
+      }
+    ],
+    "marketplace": {
+      "marketplace": "everyinfra-seo-skills",
+      "plugins": [
+        "seo-suite"
+      ],
+      "add": "/plugin marketplace add everyinfra/seo-skills",
+      "install": [
+        "/plugin install seo-suite@everyinfra-seo-skills"
+      ]
+    }
+  },
+  "iart-ai/motion-skills": {
+    "v": 4,
+    "pushed_at": "2026-12-09T00:18:51Z",
+    "sha": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 10,
+        "fails": []
+      },
+      "codex": {
+        "status": "ready",
+        "checked": 10,
+        "fails": []
+      },
+      "cursor": {
+        "status": "ready",
+        "checked": 10,
+        "fails": []
+      },
+      "copilot": {
+        "status": "ready",
+        "checked": 10,
+        "fails": []
+      },
+      "opencode": {
+        "status": "ready",
+        "checked": 10,
+        "fails": []
+      },
+      "claudeai": {
+        "status": "ready",
+        "checked": 10,
+        "fails": []
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 70,
+      "scripts": [
+        "skills/animated-infographic/scripts/contact-sheet.sh",
+        "skills/animated-infographic/scripts/probe-mp4.sh",
+        "skills/animated-infographic/scripts/seek-shot.sh",
+        "skills/animation-principles/scripts/contact-sheet.sh",
+        "skills/animation-principles/scripts/probe-mp4.sh",
+        "skills/animation-principles/scripts/seek-shot.sh",
+        "skills/chart-animation/scripts/contact-sheet.sh",
+        "skills/chart-animation/scripts/probe-mp4.sh"
+      ],
+      "script_count": 29
+    },
+    "repo": "motion-skills",
+    "skill": "animated-infographic",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs animated-infographic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install iart-ai/motion-skills animated-infographic --agent claude-code --scope user --pin eaa73411fc299ef205c89ada88f0d74f018378d1"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 10 skills. Use --skill <name> for one.",
+            "code": "npx skills add iart-ai/motion-skills -a claude-code -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/iart-ai/motion-skills.git skill-src\ngit -C skill-src checkout eaa73411fc299ef205c89ada88f0d74f018378d1\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/animated-infographic ~/.claude/skills/animated-infographic"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs animated-infographic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install iart-ai/motion-skills animated-infographic --agent codex --scope user --pin eaa73411fc299ef205c89ada88f0d74f018378d1"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 10 skills. Use --skill <name> for one.",
+            "code": "npx skills add iart-ai/motion-skills -a codex -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/iart-ai/motion-skills.git skill-src\ngit -C skill-src checkout eaa73411fc299ef205c89ada88f0d74f018378d1\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/animated-infographic ~/.agents/skills/animated-infographic"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs animated-infographic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install iart-ai/motion-skills animated-infographic --agent cursor --scope user --pin eaa73411fc299ef205c89ada88f0d74f018378d1"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 10 skills. Use --skill <name> for one.",
+            "code": "npx skills add iart-ai/motion-skills -a cursor -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/iart-ai/motion-skills.git skill-src\ngit -C skill-src checkout eaa73411fc299ef205c89ada88f0d74f018378d1\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/animated-infographic ~/.cursor/skills/animated-infographic"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs animated-infographic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install iart-ai/motion-skills animated-infographic --agent github-copilot --scope user --pin eaa73411fc299ef205c89ada88f0d74f018378d1"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 10 skills. Use --skill <name> for one.",
+            "code": "npx skills add iart-ai/motion-skills -a github-copilot -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/iart-ai/motion-skills.git skill-src\ngit -C skill-src checkout eaa73411fc299ef205c89ada88f0d74f018378d1\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/animated-infographic ~/.copilot/skills/animated-infographic"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/iart-ai/motion-skills.git --scope user --path skills/animated-infographic"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs animated-infographic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install iart-ai/motion-skills animated-infographic --agent gemini-cli --scope user --pin eaa73411fc299ef205c89ada88f0d74f018378d1"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 10 skills. Use --skill <name> for one.",
+            "code": "npx skills add iart-ai/motion-skills -a gemini-cli -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/iart-ai/motion-skills.git skill-src\ngit -C skill-src checkout eaa73411fc299ef205c89ada88f0d74f018378d1\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/animated-infographic ~/.gemini/skills/animated-infographic"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs animated-infographic. Use another skill name from the list to install a different one.",
+            "code": "gh skill install iart-ai/motion-skills animated-infographic --agent opencode --scope user --pin eaa73411fc299ef205c89ada88f0d74f018378d1"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 10 skills. Use --skill <name> for one.",
+            "code": "npx skills add iart-ai/motion-skills -a opencode -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/iart-ai/motion-skills.git skill-src\ngit -C skill-src checkout eaa73411fc299ef205c89ada88f0d74f018378d1\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/animated-infographic ~/.config/opencode/skills/animated-infographic"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 10 skills. Use --skill <name> for one.",
+            "code": "npx skills add iart-ai/motion-skills -a windsurf -g --all"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [
+      {
+        "heading": "Install the skills",
+        "steps": [
+          {
+            "text": "",
+            "code": "npx skills add iart-ai/motion-skills",
+            "lang": "bash"
+          },
+          {
+            "text": "Or in Claude Code:",
+            "code": "/plugin marketplace add iart-ai/motion-skills\n/plugin install motion-skills@motion-skills",
+            "lang": "bash"
+          },
+          {
+            "text": "Then ask for a video in your own words, or run this from the root of any repo:",
+            "code": "Use the repo-launch-video skill to make a 20-second launch video for this project from its README. Render it to out/launch.mp4 and check a few frames before you finish.",
+            "lang": "text"
+          },
+          {
+            "text": "Call iArt from your agent (MCP): your agent hands iArt the whole video and gets back an MP4 Remote MCP server (beta), part of the Pro, Ultra and Max plans. Create a key in the app (account menu → API), then:",
+            "code": "claude mcp add --transport http iart https://app.iart.ai/api/mcp --header \"Authorization: Bearer YOUR_API_KEY\"",
+            "lang": "bash"
+          }
+        ]
+      }
+    ],
+    "marketplace": {
+      "marketplace": "motion-skills",
+      "plugins": [
+        "motion-skills",
+        "tiktok-video-skills",
+        "text-message-video-skills",
+        "youtube-video-skills",
+        "ecommerce-video-skills",
+        "ad-video-skills",
+        "data-animation-skills",
+        "explainer-video-skills",
+        "map-animation-skills",
+        "web-animation-skills",
+        "motion-design-skills",
+        "kinetic-typography-skills",
+        "freelance-motion-skills",
+        "webgl-animation-skills",
+        "manim-skills",
+        "generative-illustration-skills",
+        "javascript-animation-skills",
+        "lower-thirds-skills",
+        "b-roll-skills",
+        "talking-head-skills"
+      ],
+      "add": "/plugin marketplace add iart-ai/motion-skills",
+      "install": [
+        "/plugin install motion-skills@motion-skills",
+        "/plugin install tiktok-video-skills@motion-skills",
+        "/plugin install text-message-video-skills@motion-skills",
+        "/plugin install youtube-video-skills@motion-skills",
+        "/plugin install ecommerce-video-skills@motion-skills"
       ]
     }
   }
