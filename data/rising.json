@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generated": "2026-12-24T08:21:29.914Z",
+  "date": "2026-12-24",
+  "generated": "2026-12-25T08:37:16.226Z",
   "license": "Data is free to use. A link back to RepoWeekly is appreciated.",
   "window_days": 2,
   "items": [
@@ -19,306 +19,341 @@
         "systems-programming"
       ],
       "license": "MIT",
-      "stars_total": 8105,
-      "gained_2d": 5298,
-      "gained_prev_2d": 217,
-      "age_days": 11,
+      "stars_total": 10233,
+      "gained_2d": 5272,
+      "gained_prev_2d": 2219,
+      "age_days": 12,
       "days": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "daily_gains": [
-        119,
         92,
         85,
         152,
         65,
         2154,
-        3144
+        3144,
+        2128
       ]
     },
     {
       "rank": 2,
-      "full_name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "language": "Python",
-      "topics": [],
-      "license": null,
-      "stars_total": 3842,
-      "gained_2d": 3092,
-      "gained_prev_2d": 750,
-      "age_days": 2,
+      "full_name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "license": "MIT",
+      "stars_total": 111412,
+      "gained_2d": 3299,
+      "gained_prev_2d": 1135,
+      "age_days": 319,
       "days": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "daily_gains": [
+        852,
+        905,
+        959,
+        1135,
+        0,
+        2068,
+        1231
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "topics": [],
+      "license": "MIT",
+      "stars_total": 3008,
+      "gained_2d": 3008,
+      "gained_prev_2d": 0,
+      "age_days": 0,
+      "days": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
       ],
       "daily_gains": [
         0,
         0,
         0,
         0,
-        750,
-        2247,
-        845
+        0,
+        0,
+        3008
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "full_name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "language": "C",
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
+      ],
+      "license": "AGPL-3.0",
+      "stars_total": 16467,
+      "gained_2d": 2706,
+      "gained_prev_2d": 1153,
+      "age_days": 22,
+      "days": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "daily_gains": [
+        680,
+        615,
+        702,
+        569,
+        584,
+        1810,
+        896
+      ]
+    },
+    {
+      "rank": 5,
       "full_name": "PycKamil/skyfall",
       "url": "https://github.com/PycKamil/skyfall",
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "language": "Swift",
       "topics": [],
       "license": "MIT",
-      "stars_total": 2268,
-      "gained_2d": 1798,
+      "stars_total": 2783,
+      "gained_2d": 2313,
       "gained_prev_2d": 0,
-      "age_days": 4,
+      "age_days": 5,
       "days": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "daily_gains": [
-        0,
         0,
         470,
         0,
         0,
         0,
-        1798
+        1798,
+        515
       ]
     },
     {
-      "rank": 4,
-      "full_name": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
+      "rank": 6,
+      "full_name": "cvhris144/uncensored-ai-photo-video-generators",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "language": null,
       "topics": [
-        "ai",
-        "ai-deep-fake",
-        "ai-face",
-        "ai-webcam",
-        "artificial-intelligence",
-        "deep-fake",
-        "deepfake",
-        "deepfake-webcam",
-        "faceswap",
-        "fake-webcam",
-        "gan",
-        "real-time-deepfake",
-        "realtime",
-        "realtime-deepfake",
-        "realtime-face-changer",
-        "video-deepfake",
-        "webcam",
-        "webcamera"
+        "ai-chatbot",
+        "ai-girlfriend",
+        "ai-girlfriend-chatbot",
+        "chatbots",
+        "uncensored-ai-image-video-generator"
       ],
-      "license": "AGPL-3.0",
-      "stars_total": 101550,
-      "gained_2d": 1307,
-      "gained_prev_2d": 561,
-      "age_days": 1186,
+      "license": null,
+      "stars_total": 2241,
+      "gained_2d": 2241,
+      "gained_prev_2d": 0,
+      "age_days": 0,
       "days": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "daily_gains": [
-        30,
-        18,
-        26,
-        133,
-        428,
-        762,
-        545
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2241
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
+      "full_name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "license": "Apache-2.0",
+      "stars_total": 4972,
+      "gained_2d": 2097,
+      "gained_prev_2d": 342,
+      "age_days": 14,
+      "days": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "daily_gains": [
+        192,
+        221,
+        218,
+        160,
+        182,
+        298,
+        1799
+      ]
+    },
+    {
+      "rank": 8,
       "full_name": "Taichu-AI/ZDTaichu5.1-4B",
       "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
       "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
       "language": "Python",
       "topics": [],
       "license": "Apache-2.0",
-      "stars_total": 1833,
-      "gained_2d": 1077,
+      "stars_total": 2528,
+      "gained_2d": 1772,
       "gained_prev_2d": 0,
-      "age_days": 5,
+      "age_days": 6,
       "days": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "daily_gains": [
-        0,
         756,
         0,
         0,
         0,
         0,
-        1077
-      ]
-    },
-    {
-      "rank": 6,
-      "full_name": "khang99kl/ai-pentest",
-      "url": "https://github.com/khang99kl/ai-pentest",
-      "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
-      "language": "Python",
-      "topics": [
-        "ai-pentest",
-        "ai-security",
-        "cli",
-        "owasp",
-        "penetration-testing",
-        "python",
-        "security-audit",
-        "security-tools",
-        "vulnerability-scanner",
-        "web-security"
-      ],
-      "license": "Other",
-      "stars_total": 833,
-      "gained_2d": 833,
-      "gained_prev_2d": 0,
-      "age_days": 1,
-      "days": [
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "daily_gains": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        833,
-        0
-      ]
-    },
-    {
-      "rank": 7,
-      "full_name": "alibaba/open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "topics": [
-        "agent",
-        "agent-skills",
-        "code-review",
-        "code-review-assistant",
-        "harness",
-        "repository-level-context"
-      ],
-      "license": "Apache-2.0",
-      "stars_total": 60571,
-      "gained_2d": 796,
-      "gained_prev_2d": 87,
-      "age_days": 219,
-      "days": [
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "daily_gains": [
-        52,
-        41,
-        41,
-        40,
-        47,
-        371,
-        425
-      ]
-    },
-    {
-      "rank": 8,
-      "full_name": "IA-pour-adultes/ai-best-video-tool",
-      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
-      "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-      "language": null,
-      "topics": [
-        "ai-image-generator-free",
-        "uncensored-ai-image-video-generator"
-      ],
-      "license": null,
-      "stars_total": 1938,
-      "gained_2d": 702,
-      "gained_prev_2d": 244,
-      "age_days": 9,
-      "days": [
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "daily_gains": [
-        196,
-        473,
-        99,
-        244,
-        0,
-        702,
-        0
+        1077,
+        695
       ]
     },
     {
       "rank": 9,
+      "full_name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ],
+      "license": "Apache-2.0",
+      "stars_total": 130734,
+      "gained_2d": 1305,
+      "gained_prev_2d": 422,
+      "age_days": 403,
+      "days": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "daily_gains": [
+        363,
+        390,
+        370,
+        422,
+        0,
+        904,
+        401
+      ]
+    },
+    {
+      "rank": 10,
       "full_name": "anthropics/crypto-notes",
       "url": "https://github.com/anthropics/crypto-notes",
       "description": null,
       "language": "Lean",
       "topics": [],
       "license": "CC0-1.0",
-      "stars_total": 1969,
-      "gained_2d": 690,
+      "stars_total": 2570,
+      "gained_2d": 1291,
       "gained_prev_2d": 0,
-      "age_days": 20,
+      "age_days": 21,
       "days": [
-        "2026-12-17",
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "daily_gains": [
         0,
@@ -326,52 +361,8 @@
         0,
         0,
         0,
-        0,
-        690
-      ]
-    },
-    {
-      "rank": 10,
-      "full_name": "pepedd864/open-remote",
-      "url": "https://github.com/pepedd864/open-remote",
-      "description": "OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 | Cross-platform, open-source remote desktop with account-free LAN pairing and self-hosting.",
-      "language": "Dart",
-      "topics": [
-        "android",
-        "cross-platform",
-        "flutter",
-        "golang",
-        "ios",
-        "linux",
-        "macos",
-        "remote-control",
-        "remote-desktop",
-        "self-hosted",
-        "web",
-        "windows"
-      ],
-      "license": "GPL-3.0",
-      "stars_total": 986,
-      "gained_2d": 643,
-      "gained_prev_2d": 0,
-      "age_days": 22,
-      "days": [
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23"
-      ],
-      "daily_gains": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        643
+        690,
+        601
       ]
     }
   ]
