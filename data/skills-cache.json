@@ -4899,15 +4899,152 @@
     "citrolabs/ego-lite:.github/dev-skills/ego-lite-simplify/SKILL.md:2026-12-29T09:08:57Z": "Find and implement evidence-backed simplifications in the ego-lite repository. Use when reviewing the codebase for dead code, duplicated state or APIs, speculative abstractions, unnecessary compatibility layers, hand-written infrastructure, excessive tests or documentation, or when the user asks to ",
     "citrolabs/ego-lite:package/ego-browser/skill-body/SKILL.md:2026-12-29T09:08:57Z": "",
     "citrolabs/ego-lite:plugins/ego/skills/ego-browser/SKILL.md:2026-12-29T09:08:57Z": "When you need a browser, read this Skill by default. Use it to open and operate websites, fill forms, click buttons, take screenshots, extract page data, sign in, and perform other browser automation tasks, as well as web app testing, dogfooding, QA, bug investigation, and app-quality review. ego-br",
-    "citrolabs/ego-lite:skills/ego-browser/SKILL.md:2026-12-29T09:08:57Z": "When you need a browser, read this Skill by default. Use it to open and operate websites, fill forms, click buttons, take screenshots, extract page data, sign in, and perform other browser automation tasks, as well as web app testing, dogfooding, QA, bug investigation, and app-quality review. ego-br"
+    "citrolabs/ego-lite:skills/ego-browser/SKILL.md:2026-12-29T09:08:57Z": "When you need a browser, read this Skill by default. Use it to open and operate websites, fill forms, click buttons, take screenshots, extract page data, sign in, and perform other browser automation tasks, as well as web app testing, dogfooding, QA, bug investigation, and app-quality review. ego-br",
+    "morluto/rea:.agents/skills/rea-analysis-optimization/SKILL.md:2026-12-30T09:02:46Z": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and Evidence. Use for analysis bottlenecks and cache or query design; CI/test-suite optimization belongs to rea-ci-tests-audit.",
+    "morluto/rea:.agents/skills/rea-artifact-format/SKILL.md:2026-12-30T09:02:46Z": "Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.",
+    "morluto/rea:.agents/skills/rea-bug-fix/SKILL.md:2026-12-30T09:02:46Z": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide CI audits.",
+    "morluto/rea:.agents/skills/rea-changelog-update/SKILL.md:2026-12-30T09:02:46Z": "Prepare or rewrite REA release changelogs and GitHub release notes from pinned Git history, with verified contributor thanks and Release Please synchronization.",
+    "morluto/rea:.agents/skills/rea-ci-tests-audit/SKILL.md:2026-12-30T09:02:46Z": "Audit REA CI and test suites for correctness, fixture drift, false passes, and measured performance; use for suite or workflow investigations and efficiency changes, rather than ordinary feature testing or a single test failure.",
+    "morluto/rea:.agents/skills/rea-tool-design/SKILL.md:2026-12-30T09:02:46Z": "Audit, investigate, design, or change REA investigation tools, CLI/MCP contracts, provider capabilities, and Evidence semantics.",
+    "morluto/rea:.agents/skills/reverse-engineer-anything/SKILL.md:2026-12-30T09:02:46Z": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested",
+    "morluto/rea:.cursor-plugin/skills/reverse-engineer-anything/SKILL.md:2026-12-30T09:02:46Z": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested",
+    "PopostAI/popost:skills/popost/SKILL.md:2026-12-30T08:37:44Z": "Reproduce reference videos with new content; create, reproduce and edit social image posts; save supported social links to My Inspirations. Use for video remakes, single-image posts, carousels, editable canvas/Studio projects and inspiration saving from TikTok, Instagram, X, Xiaohongshu, Douyin, You",
+    "heygen-com/hyperframes:.agents/skills/captions-overlay/SKILL.md:2026-12-30T09:00:01Z": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video, wh",
+    "heygen-com/hyperframes:.agents/skills/changelog-video/SKILL.md:2026-12-30T09:00:01Z": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained — fon",
+    "heygen-com/hyperframes:.agents/skills/cut-the-curve/SKILL.md:2026-12-30T09:00:01Z": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow three-phase",
+    "heygen-com/hyperframes:.agents/skills/motion-doctrine/SKILL.md:2026-12-30T09:00:01Z": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z scale",
+    "heygen-com/hyperframes:.agents/skills/oversized-cursor/SKILL.md:2026-12-30T09:00:01Z": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap high-yi",
+    "heygen-com/hyperframes:.agents/skills/seam-craft/SKILL.md:2026-12-30T09:00:01Z": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark fil",
+    "heygen-com/hyperframes:.claude/skills/captions-overlay/SKILL.md:2026-12-30T09:00:01Z": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video, wh",
+    "heygen-com/hyperframes:.claude/skills/changelog-video/SKILL.md:2026-12-30T09:00:01Z": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained — fon",
+    "heygen-com/hyperframes:.claude/skills/cut-the-curve/SKILL.md:2026-12-30T09:00:01Z": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow three-phase",
+    "heygen-com/hyperframes:.claude/skills/motion-doctrine/SKILL.md:2026-12-30T09:00:01Z": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z scale",
+    "heygen-com/hyperframes:.claude/skills/oversized-cursor/SKILL.md:2026-12-30T09:00:01Z": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap high-yi",
+    "heygen-com/hyperframes:.claude/skills/seam-craft/SKILL.md:2026-12-30T09:00:01Z": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark fil",
+    "0x0funky/agent-sprite-forge:skills/codeart2d/SKILL.md:2026-12-29T21:19:52Z": "Explicit-only last resort. Draws game art from code, with no image model - pixel sprites from a PixelSpec, flat vector props, UI and icons from portable SVG, rigged characters with planted feet, FX with a JS runtime, seam-proven autotiles, playable top-down layouts with collision, stylized parallax ",
+    "0x0funky/agent-sprite-forge:skills/generate2dmap/SKILL.md:2026-12-29T21:19:52Z": "Plan and build 2D game maps and scenes - top-down and side-scrolling levels, tilemaps, prop packs, parallax backgrounds, HD-2D plates; living maps from above with wind, water and lamps, side views with real depth and HD-2D battles on a lit stage (pictures, film, a page to play) - with collision and ",
+    "0x0funky/agent-sprite-forge:skills/generate2dmedia/SKILL.md:2026-12-29T21:19:52Z": "The art-route layer of the Forge skills. route_media.py is the one command that generates an image or an image-to-video clip - through the paid API of any provider whose key is configured (OpenAI, Google Gemini, xAI, BytePlus ModelArk, fal.ai; the configured key is the owner's consent), else through",
+    "0x0funky/agent-sprite-forge:skills/generate2dsprite/SKILL.md:2026-12-29T21:19:52Z": "Make game-ready 2D characters, creatures, bosses with parts that break off, props, icons and FX as master stills, sprite sheets or animation clips; things that turn and break; small figures in eight directions. Generate the art (image generation is the default, through generate2dmedia route_media.py",
+    "0x0funky/agent-sprite-forge:skills/video2dsprite/SKILL.md:2026-12-29T21:19:52Z": "Turn one approved master still into a character's whole animated sprite set - one image-to-video clip per action (idle, walk, run, attack, jump, hurt, cast and so on), all from that still, generated through generate2dmedia route_media.py (the xAI API when a key is configured, else the local Grok CLI",
+    "pbakaus/impeccable:.agent/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.agents/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.claude/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+    "pbakaus/impeccable:.cursor/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.devin/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.dsh/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.gemini/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.github/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.hermes/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.kiro/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.omp/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "pbakaus/impeccable:.opencode/skills/impeccable/SKILL.md:2026-12-29T15:40:39Z": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX rev",
+    "shanraisshan/claude-code-best-practice:.claude/skills/agent-browser/SKILL.md:2026-12-30T06:32:21Z": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a form",
+    "shanraisshan/claude-code-best-practice:.claude/skills/presentation/presentation-structure/SKILL.md:2026-12-30T06:32:21Z": "Knowledge about the presentation slide format, weight system, navigation, and section structure",
+    "shanraisshan/claude-code-best-practice:.claude/skills/presentation/presentation-styling/SKILL.md:2026-12-30T06:32:21Z": "Knowledge about CSS classes, component patterns, and syntax highlighting in the presentation",
+    "shanraisshan/claude-code-best-practice:.claude/skills/presentation/vibe-to-agentic-framework/SKILL.md:2026-12-30T06:32:21Z": "The conceptual framework behind the presentation — what \"Vibe Coding to Agentic Engineering\" means, why the journey is structured the way it is, and how every slide fits the narrative arc",
+    "shanraisshan/claude-code-best-practice:.claude/skills/time-skill/SKILL.md:2026-12-30T06:32:21Z": "Display the current time in Pakistan Standard Time (PKT, UTC+5). Use when the user asks for the current time, Pakistan time, or PKT.",
+    "shanraisshan/claude-code-best-practice:.claude/skills/weather-fetcher/SKILL.md:2026-12-30T06:32:21Z": "Instructions for fetching current weather temperature data for Dubai, UAE from Open-Meteo API",
+    "shanraisshan/claude-code-best-practice:.claude/skills/weather-svg-creator/SKILL.md:2026-12-30T06:32:21Z": "Creates an SVG weather card showing the current temperature for Dubai. Writes the SVG to orchestration-workflow/weather.svg and updates orchestration-workflow/output.md.",
+    "shanraisshan/claude-code-best-practice:agent-teams/.claude/skills/time-fetcher/SKILL.md:2026-12-30T06:32:21Z": "Instructions for fetching current Dubai time via bash command",
+    "shanraisshan/claude-code-best-practice:agent-teams/.claude/skills/time-svg-creator/SKILL.md:2026-12-30T06:32:21Z": "Creates an SVG time card showing the current time for Dubai. Writes the SVG to agent-teams/output/dubai-time.svg and updates agent-teams/output/output.md.",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-adhd/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-adhd, or when the owner wants short back and forth: 'adhd mode', 'go back and forth with me', 'ask me questions', 'talk it through'. Small turns: at most three points, one question, then wait. It answers questions about the project and shapes a loose idea into a brief, one question at ",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-bakeoff/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-bakeoff, or when the owner asks whether 100x makes better prototypes than the same agent without it: 'does 100x help', 'run the bake-off', 'compare with and without the skill'. Runs a blind skill-off against skill-on comparison from the protocol and answers with one honest paragraph an",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-continue/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-continue, or when a 100x run stopped and the owner says to pick it up: 'continue the run', 'resume the 100x run'. A watchdog message asks for the same. Resumes the unfinished run in this folder from its last true state.",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-cook/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-cook, or when the owner gives one simple idea and wants the finished product back: 'let it cook', 'cook me a booking app', 'build the whole thing until it is ready to ship', 'one prompt to a finished product'. Works out everything a finished product of that kind needs, builds it, and k",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-grind/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-grind, or when the owner wants work judged and fixed until a judge says yes: 'grind it', 'keep going until it is ready to ship', 'do not stop until the judge is happy'. Keeps judge rounds going past the usual count until a fresh judge says ready to ship with no blocker or major finding",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-judge/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-judge, or when the owner wants a second model to judge what 100x already built: 'judge it', 'is this ready to ship'. Runs judge rounds, triage and fixes, and builds nothing new. Stage 6 of a normal build runs these same rounds.",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-mockup/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-mockup, or when the owner wants to see an idea as running code fast: 'mock it up', 'just show me'. Only the moment has to work. It runs no judges, takes about 15 minutes and ends UNREVIEWED, and says so on its card and in the final message.",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-overnight/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-overnight, or when the owner is leaving and wants finished prototypes waiting: 'while I sleep', 'I'm leaving', 'build these tonight', several briefs at once. Sets the clock, arms the watchdog, runs one brief here or one child per brief, and ends with the report ranking.",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-report/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-report, or when the owner comes back and asks what 100x finished: 'what got built', 'show me the report', 'morning report'. Ranks the finished runs, says what each is and why the judge held any back, lists the runs still being built, and opens the gallery page. Nothing builds.",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-setup/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-setup, or when the owner wants to choose the models, effort or judge for 100x, or a 100x doctor check says settings are missing. Asks one question, 'which models do which job', sorts the answer into jobs and saves it.",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-solo/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-solo, or when the owner wants a whole 100x run done by this one model in this one chat, with no subagents, no helpers and no second model: 'solo', 'do it all yourself', 'never delegate'. Same pipeline as 100x. It judges its own work in writing at every step, as a stranger would, and sa",
+    "DeadInternetStudios/100x-engineer-skill:plugins/100x/skills/100x-status/SKILL.md:2026-12-29T23:40:02Z": "Use for /100x-status, or when the owner asks where a 100x project is at: 'where are we at', 'explain where this run is'. Answers in at most six lines: stage, done, next, risks, and the one thing waiting on the owner. Nothing builds. Not for git status, build status or the status of any tool but a 10",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/accesslint-audit/SKILL.md:2026-12-30T08:57:28Z": "Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a target). Prefers direct-CDP live-DOM auditing; falls back to a browser-MCP composition or HTML-string audits.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/accesslint-diff/SKILL.md:2026-12-30T08:57:28Z": "Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [name] to diff against a branch. Reports only new violations introduced, violations fixed, and pre-existing count. Use `scan` for a full audit with no diffing.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/accesslint-scan/SKILL.md:2026-12-30T08:57:28Z": "Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/fixing-accessibility/SKILL.md:2026-12-30T08:57:28Z": "Audit and fix HTML accessibility issues including ARIA labels, keyboard navigation, focus management, color contrast, and form errors. Use when adding interactive controls, forms, dialogs, or reviewing WCAG compliance.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/playwright-skill/SKILL.md:2026-12-30T08:57:28Z": "Write and run scoped Playwright browser automation, responsive checks, screenshots and login-flow tests with a local Node executor.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/screen-reader-testing/SKILL.md:2026-12-30T08:57:28Z": "Test web forms and announcements with screen readers, including VoiceOver on Safari. Check navigation, ARIA and dynamic feedback.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/ui-a11y/SKILL.md:2026-12-30T08:57:28Z": "Audit a component or page for accessibility issues and fix them",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/ui-states/SKILL.md:2026-12-30T08:57:28Z": "Design and build the UI states agents forget: first use, empty, loading, error, offline, no results, long content, permission denied and success.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/wcag-audit-patterns/SKILL.md:2026-12-30T08:57:28Z": "Comprehensive guide to auditing web content against WCAG 2.2 guidelines with actionable remediation strategies.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-accessibility-inclusive-ux/skills/webapp-testing/SKILL.md:2026-12-30T08:57:28Z": "To test local web applications, write native Python Playwright scripts.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-agent-mcp-builder/skills/agent-evaluation-reporting/SKILL.md:2026-12-30T08:57:28Z": "Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparable.",
+    "sickn33/agentic-awesome-skills:plugins/aasb-aas-agent-mcp-builder/skills/agent-evaluation/SKILL.md:2026-12-30T08:57:28Z": "Evaluate agent behavior with versioned cases and explicit verifiers. Use when comparing agent or prompt changes, reproducing failures, or running agent regression tests.",
+    "tt-a1i/archify:.agents/skills/archify-review/SKILL.md:2026-12-30T08:52:13Z": "Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use for issue triage, change reviews, and code quality assessments.",
+    "tt-a1i/archify:.agents/skills/archify-tuning/SKILL.md:2026-12-30T08:52:13Z": "Improve Archify diagram accuracy, visual quality and complete authoring speed with fewer repairs. Use for generation experiments or evaluating changes to layout, routing, diagnostics, authoring instructions and acceptance rules against actual diagrams and agent traces.",
+    "tt-a1i/archify:.agents/skills/simplify-codebase/SKILL.md:2026-12-30T08:52:13Z": "Simplification audit or authorized codebase simplification whose stated objective is to remove accidental complexity. Use for evidence-backed deletion or consolidation of dead code, duplicate state, redundant APIs or layers, ownerless abstractions, obsolete compatibility or design records, and over-",
+    "tt-a1i/archify:.agents/skills/test-value/SKILL.md:2026-12-30T08:52:13Z": "Improve test value and feedback cost when auditing slow, flaky, redundant or brittle tests; choosing tests during implementation; or reviewing test changes before a commit or PR. Keep ordinary implementation and pre-commit use scoped to the affected behavior, not a repository-wide audit.",
+    "tt-a1i/archify:archify-pr/SKILL.md:2026-12-30T08:52:13Z": "Explain git branch changes, diffs, GitHub pull requests and GitLab merge requests with architecture, workflow, sequence, ERD or lifecycle diagrams. Offer optional diagrams for material architecture, flow, schema or async-state changes. Build local packs by default. Publish stories or static diagrams",
+    "tt-a1i/archify:archify/SKILL.md:2026-12-30T08:52:13Z": "Use when visualizing requirements, Mermaid or code as architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline or waterfall diagrams. Show a complete behavior on canvas with distinct roles, the key guard or failure and the outcome. Use role sublabels and verified card",
+    "mvanhorn/last30days-skill:skills/last30days/SKILL.md:2026-12-30T06:27:53Z": "Research the last 30 days; doctor diagnoses broken sources.",
+    "paperclipai/paperclip:.agents/skills/add-product-e2e-eval/SKILL.md:2026-12-30T09:02:29Z": "Add or extend a Paperclip full-stack runner E2E workflow, fixture, matcher, or report evidence path for local or Daytona execution.",
+    "paperclipai/paperclip:.agents/skills/add-runner-eval/SKILL.md:2026-12-30T09:02:29Z": "Add or extend a Paperclip Runner protocol evaluation definition, roster, assertion, or report fixture with provenance and narrow validation.",
+    "paperclipai/paperclip:.agents/skills/channels-queues-and-workflows/SKILL.md:2026-12-30T09:02:29Z": "Design and run Paperclip channel queues, inboxes, and multi-agent workflows with leases, assign, handoff, CAS labels, DAG deps, and human gates.",
+    "paperclipai/paperclip:.agents/skills/check-pr/SKILL.md:2026-12-30T09:02:29Z": "Check a GitHub, GitLab, or Perforce PR/MR/CL for review comments, failing checks, and PR-body gaps. Use when asked to inspect, fix, or prepare a change for submission.",
+    "paperclipai/paperclip:.agents/skills/company-creator/SKILL.md:2026-12-30T09:02:29Z": "Create agent company packages that conform to agentcompanies/v1. Use when asked to create a company, scaffold an agent team, hire agents, or turn a repo/skills collection into a company package.",
+    "paperclipai/paperclip:.agents/skills/create-agent-adapter/SKILL.md:2026-12-30T09:02:29Z": "Create or modify Paperclip agent adapters across server, UI, and CLI surfaces. Use when adding support for a new CLI agent, API agent, custom process, or adapter package.",
+    "paperclipai/paperclip:.agents/skills/create-connector/SKILL.md:2026-12-30T09:02:29Z": "Create a Paperclip app connector end-to-end: research official docs, run a product alignment interview to pick the right track (MCP, REST adapter, managed OAuth, skills, chat, or aggregator), implement, and prove live.",
+    "paperclipai/paperclip:.agents/skills/create-external-bot-integration/SKILL.md:2026-12-30T09:02:29Z": "Design, build and qualify personal agents such as Dot, Grok Bot and Muse in Paperclip. Use for direct MCP or native task access, two-way chat, pairing, wakeup, managed Runner work, recovery and Cloud delivery.",
+    "paperclipai/paperclip:.agents/skills/create-issue-interaction-ui/SKILL.md:2026-12-30T09:02:29Z": "Add a new Paperclip issue-thread interaction kind end-to-end. Use when repo work introduces or extends interaction cards like request_confirmation, checkbox confirmations, ask_user_questions, or suggest_tasks.",
+    "paperclipai/paperclip:.agents/skills/create-paperclip-bundled-skill/SKILL.md:2026-12-30T09:02:29Z": "Turn an idea, tweet, or task into a skill in the Paperclip skills catalog (packages/skills-catalog). Use when asked to FIND or MAKE a skill and publish it as a bundled/optional catalog skill: research prior art, reference or author it, add examples, regenerate the manifest, open a PR.",
+    "paperclipai/paperclip:.agents/skills/create-runner-adapter/SKILL.md:2026-12-30T09:02:29Z": "Add a new harness/provider integration to native Paperclip Runner, from requirements and protocol research through implementation, packaging, and real end-to-end acceptance. Use for new Runner adapters; legacy direct adapter authoring and migration are outside this skill.",
+    "paperclipai/paperclip:.agents/skills/create-verification-skill/SKILL.md:2026-12-30T09:02:29Z": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \\\"make a control skill for this repo\\\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/SKILL.md:2026-12-29T11:04:26Z": "Plan, draft, audit, and publish LinkedIn posts and comments. Use when the user wants to write a viral LinkedIn post, draft a comment or reply on any LinkedIn post URL, audit a draft against 2026 algorithm heuristics, remove AI tells, extract hook formulas from viral posts, or plan a week of content.",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/SKILL.md:2026-12-29T11:04:26Z": "Draft a LinkedIn comment on someone else's post from its URL, or reshare (repost) it to your feed with optional commentary. Use when the user pastes a post URL and asks to comment, engage, be first commenter, or repost with their thoughts. Produces 1-3 variants in the user's voice, picks a reaction,",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-content-planner/SKILL.md:2026-12-29T11:04:26Z": "Generate a 7-day LinkedIn content plan from a theme, audience, and pillars. Produces per-day post pillar, format, hook type, CTA, posting time, daily comment targets, and a weekly inbound-readiness check. Use when the user wants to plan a week or month of content, not draft a single post (use linked",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/SKILL.md:2026-12-29T11:04:26Z": "Stand up and run a LinkedIn employee advocacy program for a marketing or sales team. Covers 14-day launch playbook, brand-guideline governance, per-post time budget, cadence benchmarks, and team ROI (reach, engagement, pipeline). Triggers on \\\"employee advocacy\\\", \\\"get the team posting\\\", \\\"scale L",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/SKILL.md:2026-12-29T11:04:26Z": "Pull the people who liked or commented on any LinkedIn post and segment them by ICP fit (peer / aspirational / prospect / other). Produces an engager roster, tier breakdown, and outbound action lists (follow back, comment-drop, DM-able with one-line openers). Powered by Apify, no LinkedIn login. Tri",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md:2026-12-29T11:04:26Z": "Reverse-engineer the hook formula from a viral LinkedIn post URL. Returns which of the 20 canonical 2026 formulas it uses (anaphora, R.I.P., year-pivot, time-anchor, curiosity-gap, contrarian, comment-gate, emotional cold-open, named-gratitude, and 11 more), why it worked, and a blank template. Use ",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-humanizer/SKILL.md:2026-12-29T11:04:26Z": "Remove AI tells from LinkedIn posts/comments: AI vocab density, reveal bridges, staccato, stacked triads. Modes: `--mode audit` post auditor, `profile` voice builder, `rubric-setup` your rules, `judge` clean-context check, `learn` rules from your edits. Not for drafting from scratch (use linkedin-po",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-interviewer/SKILL.md:2026-12-29T11:04:26Z": "Interview the user for the raw material their posts are made of. Builds a lasting Story Bank of roles, numbers, turning points, scars and positions, or runs a focused interview that turns one topic into a post spine. Use when a draft has nothing concrete to draw on, or the user says interview me. No",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-post-writer/SKILL.md:2026-12-29T11:04:26Z": "Draft a new LinkedIn post from a topic, notes or a transcript with one of 20 2026 hook formulas plus founder angles, picked by goal. Offers 2-3 hooks on different ideas, marks missing opinions [MY TAKE], keeps quotes verbatim, `--mode pair` assists a draft you write. Checks it against your rubric vi",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/SKILL.md:2026-12-29T11:04:26Z": "Audit and rewrite a LinkedIn profile end-to-end for 2026: headline, About 7-step, Featured, banner, photo, Experience metrics, Skills, custom URL, recommendations. Triggers on \\\"review my profile\\\", \\\"rewrite my headline\\\", \\\"fix my About\\\", \\\"optimize banner\\\", \\\"profile audit\\\", \\\"LinkedIn bio\\\". ",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/SKILL.md:2026-12-29T11:04:26Z": "Draft a reply to one LinkedIn comment from its URL, or sweep a whole thread from just the post URL and draft a reply to every comment worth answering, in one batch. Use for replying to a comment, following an author reply, or clearing all comments on a post. Resolves the correct parentComment (Linke",
+    "sergebulaev/linkedin-skills:.codex-marketplace/linkedin-skills/skills/linkedin-repurposer/SKILL.md:2026-12-29T11:04:26Z": "Repurpose existing content into a native LinkedIn post. Take a tweet, thread, YouTube video, blog, or newsletter and rebuild it for LinkedIn: re-hook before the fold, expand to the 900 to 1300 char sweet spot, add whitespace and a CTA, move links to the first comment, run the humanizer, publish via ",
+    "alibaba/open-code-review:plugins/open-code-review/codex/skills/open-code-review-delegate/SKILL.md:2026-12-30T06:50:45Z": "Review workspace changes, PRs, commits, or branch comparisons with the host agent's model. OCR's CLI selects files and resolves rules; the host reviews them for defects and explains changes that affect users or callers. Use when the user has no separate API key for OCR or wants to reuse their coding",
+    "alibaba/open-code-review:plugins/open-code-review/codex/skills/open-code-review/SKILL.md:2026-12-30T06:50:45Z": "Review workspace changes, PRs, commits, or branch comparisons with OCR's native review pipeline and independently configured model provider. Produces line-level findings and explains the behavior and impact of workspace and committed changes by default. Fixes code only when requested. Use when the u",
+    "alibaba/open-code-review:plugins/open-code-review/skills/open-code-review-delegate/SKILL.md:2026-12-30T06:50:45Z": "Review workspace changes, PRs, commits, or branch comparisons with the host agent's model. OCR's CLI selects files and resolves rules; the host reviews them for defects and explains changes that affect users or callers. Use when the user has no separate API key for OCR or wants to reuse their coding",
+    "alibaba/open-code-review:plugins/open-code-review/skills/open-code-review/SKILL.md:2026-12-30T06:50:45Z": "Review workspace changes, PRs, commits, or branch comparisons with OCR's native review pipeline and independently configured model provider. Produces line-level findings and explains the behavior and impact of workspace and committed changes by default. Fixes code only when requested. Use when the u",
+    "alibaba/open-code-review:skills/open-code-review-delegate/SKILL.md:2026-12-30T06:50:45Z": "Review workspace changes, PRs, commits, or branch comparisons with the host agent's model. OCR's CLI selects files and resolves rules; the host reviews them for defects and explains changes that affect users or callers. Use when the user has no separate API key for OCR or wants to reuse their coding",
+    "alibaba/open-code-review:skills/open-code-review/SKILL.md:2026-12-30T06:50:45Z": "Review workspace changes, PRs, commits, or branch comparisons with OCR's native review pipeline and independently configured model provider. Produces line-level findings and explains the behavior and impact of workspace and committed changes by default. Fixes code only when requested. Use when the u",
+    "career-ops-hq/career-ops:.agents/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:.antigravitycli/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:.claude/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:.grok/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:.kimi/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:.opencode/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:.qwen/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:antigravity-directory/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:claude-directory/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:cursor-directory/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "career-ops-hq/career-ops:openai-directory/skills/career-ops/SKILL.md:2026-12-30T08:47:46Z": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+    "Vincentwei1021/video-shotcraft:SKILL.md:2026-12-29T12:47:54Z": "Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects",
+    "elementalsouls/Claude-BugHunter:skills/apk-redteam-pipeline/SKILL.md:2026-12-30T04:29:33Z": "End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert extraction, exported-component enumeration, Frida runtime instrumentation templates, intent-injection probes. Built from an ",
+    "elementalsouls/Claude-BugHunter:skills/bb-local-toolkit/SKILL.md:2026-12-30T04:29:33Z": "Use the full bug bounty workflow when you also need the local path of a tool, wordlist, or clone (SecLists, jhaddix, ffuf, dalfox, ghauri, trufflehog). Covers recon, pre-hunt research, source code audit, web and API vulnerability testing (IDOR, SSRF, XSS, SQLi, OAuth), LLM security testing, bug chai",
+    "elementalsouls/Claude-BugHunter:skills/bb-methodology/SKILL.md:2026-12-30T04:29:33Z": "Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-phase non-linear hunting workflow with the critical thinking framework (developer psychology, anomaly detection, What-If experiments). Route",
+    "elementalsouls/Claude-BugHunter:skills/bug-bounty/SKILL.md:2026-12-30T04:29:33Z": "Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting. Use for subdomain and asset discovery, fingerprinting, disclosed report research, threat modeling, source code audit, web and API bugs (IDOR, SSRF, XSS, SQLi, OAuth, req",
+    "elementalsouls/Claude-BugHunter:skills/bugcrowd-reporting/SKILL.md:2026-12-30T04:29:33Z": "Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback strategy when no exact match exists, manual severity override when VRT defaults underrate impact, severity-request paragraph as first body section, OOS-clause rebuttal templates (rate limiting on auth-",
+    "elementalsouls/Claude-BugHunter:skills/cloud-iam-deep/SKILL.md:2026-12-30T04:29:33Z": "Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis. Covers IAM enumeration (aws iam, az role, gcloud iam), STS/AssumeRole chaining, Azure Managed Identity abuse (via SSRF/leak), GCP service account JSON abu",
+    "elementalsouls/Claude-BugHunter:skills/enterprise-vpn-attack/SKILL.md:2026-12-30T04:29:33Z": "External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Pulse Secure / Ivanti Connect Secure, SonicWall, F5 Big-IP. Covers version fingerprinting, CVE matrix (2018-2026), AAA backend identification, d",
+    "elementalsouls/Claude-BugHunter:skills/evidence-hygiene/SKILL.md:2026-12-30T04:29:33Z": "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools workflow), PII black-bar discipline (what to mask in other-user data — names, emails, phones, faces — vs what is safe to leave ",
+    "elementalsouls/Claude-BugHunter:skills/exploit-completion/SKILL.md:2026-12-30T04:29:33Z": "Drive a single exploit attempt all the way to proof instead of giving up one step early — for the failure where you found the bug and wrote the right payload but never confirmed it landed. Three mechanics: (1) inspect and FOLLOW every redirect (a 3xx is a step in the flow, not the end — the reflecti",
+    "elementalsouls/Claude-BugHunter:skills/exploit-research/SKILL.md:2026-12-30T04:29:33Z": "Turn vulnerability-scanner and CVE output into a scoped, working proof — the bridge between 'the scanner reports CVE-XXXX' and 'the exploit actually landed.' Use when you have Nessus or OpenVAS results, a service-banner-to-CVE match, an Exploit-DB/searchsploit hit, a Metasploit module, or a public P",
+    "elementalsouls/Claude-BugHunter:skills/grill-me/SKILL.md:2026-12-30T04:29:33Z": "Engagement-intake interrogation — grill the operator one question at a time until the work is fully specified BEFORE any probe fires. Closes the gap where a vague scope or goal burns the engagement on out-of-scope assets and produces N/A submissions. Two intents: engagement-intake (bug-bounty or red",
+    "elementalsouls/Claude-BugHunter:skills/hunt-api-misconfig/SKILL.md:2026-12-30T04:29:33Z": "Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true} on profile/account/reset endpoints — server blindly applies. JWT signature/crypto forging (alg:none, key confusion, kid/jku) is owned by hu",
+    "citrolabs/ego-lite:.github/dev-skills/ego-lite-simplify/SKILL.md:2026-12-30T07:29:48Z": "Find and implement evidence-backed simplifications in the ego-lite repository. Use when reviewing the codebase for dead code, duplicated state or APIs, speculative abstractions, unnecessary compatibility layers, hand-written infrastructure, excessive tests or documentation, or when the user asks to ",
+    "citrolabs/ego-lite:package/ego-browser/skill-body/SKILL.md:2026-12-30T07:29:48Z": "",
+    "citrolabs/ego-lite:plugins/ego/skills/ego-browser/SKILL.md:2026-12-30T07:29:48Z": "When you need a browser, read this Skill by default. Use it to open and operate websites, fill forms, click buttons, take screenshots, extract page data, sign in, and perform other browser automation tasks, as well as web app testing, dogfooding, QA, bug investigation, and app-quality review. ego-br",
+    "citrolabs/ego-lite:skills/ego-browser/SKILL.md:2026-12-30T07:29:48Z": "When you need a browser, read this Skill by default. Use it to open and operate websites, fill forms, click buttons, take screenshots, extract page data, sign in, and perform other browser automation tasks, as well as web app testing, dogfooding, QA, bug investigation, and app-quality review. ego-br",
+    "cathrynlavery/diagram-design:skills/diagram-design/SKILL.md:2026-12-30T05:47:11Z": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric pl"
   },
   "summaries": {
     "morluto/rea": {
-      "pushed_at": "2026-12-23T08:22:49Z",
-      "hash": "313fa511a8bbd02aa959d5822668b4ea43130c42",
+      "pushed_at": "2026-12-30T09:02:46Z",
+      "hash": "6fac0876816e57314470673068d062864a2d4025",
       "summary": {
-        "what_it_is": "The skills teach an AI coding agent to reverse engineer software by inspecting built artifacts or recordings, returning evidence such as functions, module relationships, and network requests, with support for native binary analysis using tools like Hopper, Ghidra, or IDA.",
-        "who_its_for": "Developers and students who want their AI agents to analyze and understand existing software behavior, from web apps to native binaries."
+        "what_it_is": "Skills that teach an AI coding agent to reverse engineer software by inspecting built artifacts or recordings, returning evidence such as functions, module relationships, and network requests down to the binary level.",
+        "who_its_for": "Developers and students who want their AI coding agents to analyze and understand how existing applications, games, or websites work internally."
       }
     },
     "anthropics/skills": {
@@ -4943,11 +5080,11 @@
       }
     },
     "Leonxlnx/taste-skill": {
-      "pushed_at": "2026-12-23T08:18:15Z",
-      "hash": "f2f6082739dd687319968fb3a0d5cd3ed7e48394",
+      "pushed_at": "2026-12-28T16:57:34Z",
+      "hash": "26cb44b1b8d163f42e7aca73360aea89ff2e45fa",
       "summary": {
-        "what_it_is": "Taste Skill gives coding agents design taste for building websites, portfolios, and dashboards. It picks layouts, writes copy, uses reference images, and verifies results in a browser instead of producing generic AI pages.",
-        "who_its_for": "Developers and teams who want their AI coding agents to create polished, art-directed web interfaces with proper design judgment."
+        "what_it_is": "This repository provides agent skills that help coding agents design and build websites, portfolios, and dashboards with art direction. Given a brief and assets, the skills pick layouts, write copy, and verify results in a browser.",
+        "who_its_for": "Developers and designers who want their coding agents to create polished, art-directed web interfaces instead of generic AI-generated pages."
       }
     },
     "paperclipai/paperclip": {
@@ -4959,11 +5096,11 @@
       }
     },
     "pbakaus/impeccable": {
-      "pushed_at": "2026-12-23T06:25:34Z",
+      "pushed_at": "2026-12-29T15:40:39Z",
       "hash": "ca3b08caf716ce636f38fd27a4d98bfb26b67478",
       "summary": {
-        "what_it_is": "Impeccable installs a set of 24 design-focused commands that let a coding agent critique, audit, and iteratively improve UI implementations. It provides a shared vocabulary (like bolder, quieter, polish, harden, live) and deterministic slop-detection rules so agents can raise visual quality without guessing.",
-        "who_its_for": "Developers and teams using AI coding agents (Claude Code, Codex, Copilot, etc.) who want consistent, reviewable design improvements on existing or new interfaces."
+        "what_it_is": "A design vocabulary for AI coding agents that installs 24 commands to steer, review, finish, and iterate on interface work. It adds critique and audit reviews, a slop detector with 63 deterministic rules, and live browser iteration to catch low-quality AI output before it ships.",
+        "who_its_for": "Developers and teams using AI coding agents (Claude Code, Codex, Copilot, etc.) who want consistent, higher-quality design outcomes and a shared language for directing agents."
       }
     },
     "nexu-io/open-design": {
@@ -5263,11 +5400,11 @@
       }
     },
     "doorlessai/explainer-video": {
-      "pushed_at": "2026-12-18T05:23:44Z",
-      "hash": "161ece622130c91304e62bef3aeab822ab69c854",
+      "pushed_at": "2026-12-29T02:31:01Z",
+      "hash": "649c98e6fedcca2764f74114c42f7f79cf6fdbc1",
       "summary": {
-        "what_it_is": "This skill teaches an AI coding agent to generate explainer videos by selecting from 132 deterministic Three.js, WebGL, and Canvas templates that recreate the visual styles of 100+ viral YouTube channels. It renders crisp 1080p MP4s locally with voice, captions, and sound at zero API cost.",
-        "who_its_for": "Developers and content creators who want to produce high-quality animated explainer videos programmatically without paying for AI video generation services."
+        "what_it_is": "This skill teaches an AI coding agent to generate explainer videos by selecting from 133 deterministic Three.js, WebGL, and Canvas templates that recreate the visual styles of 100+ viral YouTube channels (like Vox, Kurzgesagt, 3Blue1Brown) and rendering crisp 1080p MP4s locally with voice, captions, and sound at zero API cost.",
+        "who_its_for": "Developers and content creators who want to programmatically produce high-quality animated explainer videos in the style of top YouTube channels without paying for AI video generation."
       }
     },
     "erkamyaman/unslop-anything": {
@@ -5279,11 +5416,11 @@
       }
     },
     "PopostAI/popost": {
-      "pushed_at": "2026-12-17T06:17:11Z",
-      "hash": "ef0d0008651f517f21b7949bc88df5fbe0ecac87",
+      "pushed_at": "2026-12-30T08:37:44Z",
+      "hash": "7b08760c091cdd7877868a0bc857e9866698665c",
       "summary": {
-        "what_it_is": "The Popost skill lets AI agents remake viral social media videos and image posts by pasting links from 10+ platforms like TikTok, Instagram, and YouTube, using 200+ templates to recreate content as editable projects.",
-        "who_its_for": "Developers and creators who want to add viral content remaking capabilities to AI agents such as Codex, Claude Code, DSH, and WorkBuddy."
+        "what_it_is": "The skill teaches an AI agent to remake viral social videos and image posts by taking links from 10+ platforms (TikTok, Instagram, YouTube, etc.) and turning them into editable projects using 200+ templates and 20+ AI agents. It runs locally as an open-source alternative to tools like Canva and CapCut.",
+        "who_its_for": "Developers and content creators who want to programmatically recreate viral social media content from URLs."
       }
     },
     "danielwh2/sprite-stacking": {
@@ -5319,11 +5456,11 @@
       }
     },
     "Aaryan1524/Visualize": {
-      "pushed_at": "2026-12-23T05:33:34Z",
-      "hash": "e900fad14a569a4570d57b7870b5cf0a818126d5",
+      "pushed_at": "2026-12-28T20:44:02Z",
+      "hash": "0ad1fd29775ca7aebbbde4960cc92e129a309d67",
       "summary": {
-        "what_it_is": "A skill that turns a one-line request into an interactive 3D visual explanation with step-through guidance. It generates offline files containing volumetric WebGL 3D cutaways of physical machines (like jet engines, rocket engines, fusion reactors) and tactile diagrams for algorithms, paired with a narrated walkthrough that lets users explore a running model, inspect assumptions, and follow references.",
-        "who_its_for": "Developers, educators, and students who want to create or study interactive visual explanations of complex physical systems and algorithms."
+        "what_it_is": "A skill that turns a one-line request into an interactive 3D visual explanation with cutaway diagrams, volumetric WebGL models, and guided narration for physical machines, devices, and algorithmic systems.",
+        "who_its_for": "Developers, educators, and students who want to create or explore step-through visual lessons for complex engineering systems and algorithms."
       }
     },
     "kubai087/kubai-icons": {
@@ -5343,11 +5480,11 @@
       }
     },
     "danielwh2/ply2d": {
-      "pushed_at": "2026-12-17T23:12:35Z",
+      "pushed_at": "2026-12-29T09:22:56Z",
       "hash": "e94826121cff01545d31581859dc3172e8ec1af2",
       "summary": {
-        "what_it_is": "The skills teach an AI coding agent how to use the ply2d engine to render 2.5D pixel-art sprites from 3D models, voxel files, or PNG slice strips on a plain 2D canvas without WebGL, including model importing, React components, and adapters for Godot, Phaser, and Unity.",
-        "who_its_for": "Developers building lightweight 2.5D pixel-art games or visualizations who need a zero-dependency engine with multi-framework support."
+        "what_it_is": "The skill teaches an AI coding agent how to use ply2d to import 3D models or slice strips and render them as shaded, outlined 2.5D pixel-art sprites on a plain 2D canvas without WebGL, with adapters for React, Godot 4, Phaser 3, and Unity.",
+        "who_its_for": "Developers building 2.5D pixel-art games or visualizations who want a lightweight, zero-dependency renderer with multi-engine support."
       }
     },
     "Moh4696/cinematic-skill": {
@@ -5359,11 +5496,11 @@
       }
     },
     "Leonxlnx/cinetic": {
-      "pushed_at": "2026-12-16T16:54:37Z",
-      "hash": "4eb208d66ea72b5e7dd4ce0ff1755b6d2b8dcf30",
+      "pushed_at": "2026-12-26T18:28:23Z",
+      "hash": "4240c8e09e55bfeaf279305e14a10dc6b82ea29a",
       "summary": {
-        "what_it_is": "Cinetic is a motion design skill for coding agents that creates cinematic launch films, feature demos, product updates, and explainers from code. Cinetic Studio helps agents write scripts, animate artwork, cut to music, and verify exports, delivering both the finished film and the editable source code.",
-        "who_its_for": "Developers and coding agents who want to produce motion design films programmatically."
+        "what_it_is": "Cinetic Studio is a motion design skill that helps coding agents create cinematic launch films, feature demos, product updates, and explainers by writing scripts, animating artwork, cutting to music, and checking exports. It delivers both the finished film and the editable source code.",
+        "who_its_for": "Developers and coding agents who want to produce motion design videos from code with full creative control over the output."
       }
     },
     "mankidev/antialgorithm": {
@@ -5391,11 +5528,11 @@
       }
     },
     "heygen-com/hyperframes": {
-      "pushed_at": "2026-12-23T07:37:44Z",
+      "pushed_at": "2026-12-30T09:00:01Z",
       "hash": "8ce1ad59351285796628fba454699c1eacc6b329",
       "summary": {
-        "what_it_is": "The skills in this repository teach an AI coding agent how to create, edit, and render videos by writing HTML, CSS, and JavaScript. They cover tasks like adding captions, creating changelog videos, applying motion effects, designing cursor overlays, and building reusable video components.",
-        "who_its_for": "Developers and AI coding agents (Claude Code, Codex, Cursor) who want to programmatically generate and edit MP4 videos from code."
+        "what_it_is": "The skills teach an AI coding agent to create, edit, and render videos by writing HTML, CSS, and JavaScript that HyperFrames turns into deterministic MP4 files. They cover techniques like adding captions, creating changelog videos, applying motion effects, and building reusable video components.",
+        "who_its_for": "Developers and AI coding agents (Claude Code, Codex, Cursor) who want to generate or edit videos programmatically using web technologies."
       }
     },
     "mvanhorn/last30days-skill": {
@@ -5407,11 +5544,11 @@
       }
     },
     "nexu-io/opentv": {
-      "pushed_at": "2026-12-23T08:19:42Z",
-      "hash": "a01ca7a697d27b8688c7560d164f9c1df0425368",
+      "pushed_at": "2026-12-30T07:45:06Z",
+      "hash": "02ae984750cac9840d04d54ac9e0e885283ef2b6",
       "summary": {
-        "what_it_is": "OpenTV provides 24 skills that teach AI coding agents to create short dramas, motion comics, and viral video content using 210+ remixable templates. Skills cover script breakdown, infinite-canvas DAGs, character casting, cinematic shot design, action choreography, anime keyframe motion, 3D sculpting, lip-sync, and FFmpeg mastering for platforms like ReelShort, DramaBox, and TikTok at 1/10 production cost.",
-        "who_its_for": "Developers and creators who want to build AI-driven short drama and motion comic pipelines with coding agents like Claude Code, Codex, or DeepSeek."
+        "what_it_is": "OpenTV provides 27 skills that teach AI coding agents to create short dramas and motion comics using 210+ remixable templates, infinite-canvas DAGs, keyframe animation, lip-sync, and FFmpeg mastering — all driven locally or via 1/10-cost models for platforms like ReelShort, DramaBox, and TikTok.",
+        "who_its_for": "Developers and creators who want to produce viral short-form video content at low cost by directing AI agents through script breakdown, storyboarding, character casting, and multi-platform distribution workflows."
       }
     },
     "brianlee0113/hire-your-mck": {
@@ -5420,6 +5557,62 @@
       "summary": {
         "what_it_is": "A Claude Skill that turns a brief or research into a McKinsey-style PowerPoint deck with a governing storyline, action titles on every slide, editable charts, and a separate Excel workbook that cites a source for every number.",
         "who_its_for": "Consultants, executives, and analysts who need to produce data-backed, consulting-quality slide decks quickly."
+      }
+    },
+    "0x0funky/agent-sprite-forge": {
+      "pushed_at": "2026-12-29T21:19:52Z",
+      "hash": "ea3684cef1dc0d7f94bffa9a60f7e36dfddc5069",
+      "summary": {
+        "what_it_is": "This repository provides five agent skills that generate 2D game art including characters, animations, maps, and playable browser games from natural language requests.",
+        "who_its_for": "Developers using AI coding agents like Claude Code, Codex, Grok, or Antigravity who want to create 2D game assets and playable games without manual art creation."
+      }
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "pushed_at": "2026-12-30T06:32:21Z",
+      "hash": "0160da11e7c91e4c7cb7d3f80ab9a925c0c596ec",
+      "summary": {
+        "what_it_is": "The skills teach agents how to browse the web, create structured and styled presentations, fetch time and weather data, generate SVG visualizations, and apply a framework for moving from informal coding to structured agentic engineering.",
+        "who_its_for": "Developers and students building or learning to build skills for Claude Code agents."
+      }
+    },
+    "TiElixir/blender-anything": {
+      "pushed_at": "2026-12-26T17:43:15Z",
+      "hash": "d856f4869e97a8cc9efe010f4392c02ab2c7b0a0",
+      "summary": {
+        "what_it_is": "A skill that lets an AI coding agent take a phone video of a real space and rebuild it in Blender at real-world scale. It solves the camera path, measures the scene using known references like floor tiles or door heights, reconstructs geometry, matches lighting, and labels each object as measured, estimated, or guessed with error margins.",
+        "who_its_for": "Developers and students using AI coding agents (tested with Claude Code) who want to turn phone videos into editable, accurately scaled Blender scenes."
+      }
+    },
+    "Motionsites-AI/claude-skill": {
+      "pushed_at": "2026-12-28T06:21:25Z",
+      "hash": "f2c38459cc7123cea4a5618abe69794ea9247b67",
+      "summary": {
+        "what_it_is": "The skills teach an AI coding agent to build cinematic, movie-like websites including scroll-driven narrative sites, immersive walk-in experiences for physical businesses, interactive 3D websites with live scenes, and award-level landing pages and portfolios — all starting from 39 pre-built designs with full prompts.",
+        "who_its_for": "Developers and designers who want to create cinematic, immersive websites using Claude as a coding agent."
+      }
+    },
+    "openartifactsai/open-artifacts": {
+      "pushed_at": "2026-12-30T08:15:06Z",
+      "hash": "5b5bf7aaf156ef7aec47359d357cc831144c6249",
+      "summary": {
+        "what_it_is": "Open Artifacts provides skills that let any coding agent create editable, commentable artifacts — slides, UI designs, design systems, whiteboards, spreadsheets, data dashboards, documents, and motion — saved locally as plain files and served by a local daemon for real-time editing and export.",
+        "who_its_for": "Developers and teams using coding agents (Claude Code, Cursor, Copilot, Codex, etc.) who want agents to produce interactive, shareable deliverables instead of just code files."
+      }
+    },
+    "komako-workshop/stringers": {
+      "pushed_at": "2026-12-28T10:11:56Z",
+      "hash": "d4c9406bf6c60ccdd6d17f7e454c6e74fdc02d97",
+      "summary": {
+        "what_it_is": "The skills in this repository help AI coding agents build complete indie mobile apps by providing real-device mobile craft and live App Store commercial data across 9 tracks: UI design (300+ iOS styles), 60fps animations, paywall flows with revenue and backlash data, App Store optimization, preflight checks, promo video patterns, design skills, and playbooks.",
+        "who_its_for": "Indie mobile app developers and AI coding agent users who want to ship production-ready iOS and Expo apps with real App Store intelligence."
+      }
+    },
+    "everyinfra/seo-skills": {
+      "pushed_at": "2026-12-30T07:51:52Z",
+      "hash": "7f30135aeb5034cddb90ddd870406a2802a8f5a9",
+      "summary": {
+        "what_it_is": "A comprehensive SEO/GEO workbench skill (seo-suite) that provides global search engine optimization and generative engine optimization across 18 language markets. It includes auditing, monitoring, CI gates, a self-updating intel loop, and evidence-based recommendations — all running on Python standard library with no external API dependencies.",
+        "who_its_for": "Developers and teams building or maintaining websites for international audiences who want multilingual SEO/GEO capabilities integrated into their AI coding agents (Claude Code, Codex, Cursor, and others)."
       }
     }
   }

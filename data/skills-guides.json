@@ -8746,7 +8746,7 @@
   },
   "danielwh2/ply2d": {
     "v": 4,
-    "pushed_at": "2026-12-26T18:41:02Z",
+    "pushed_at": "2026-12-29T09:22:56Z",
     "sha": "ff25a42226608bbe260a7e44b9a68554c56145b4",
     "compat": {
       "claude": {
@@ -10172,8 +10172,8 @@
   },
   "nexu-io/opentv": {
     "v": 4,
-    "pushed_at": "2026-12-29T09:10:23Z",
-    "sha": "ff5c62ae51fdd02aae257072afc2df7a2637fd51",
+    "pushed_at": "2026-12-30T07:45:06Z",
+    "sha": "8a49baaa3cc323792c290921abb25a98d00a94de",
     "compat": {
       "claude": {
         "status": "ready",
@@ -10231,7 +10231,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent claude-code --scope user --pin ff5c62ae51fdd02aae257072afc2df7a2637fd51"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent claude-code --scope user --pin 8a49baaa3cc323792c290921abb25a98d00a94de"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10241,7 +10241,7 @@
           {
             "title": "Copy it yourself into ~/.claude/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout ff5c62ae51fdd02aae257072afc2df7a2637fd51\nmkdir -p ~/.claude/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.claude/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 8a49baaa3cc323792c290921abb25a98d00a94de\nmkdir -p ~/.claude/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.claude/skills/od-feature-intake"
           }
         ]
       },
@@ -10252,7 +10252,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent codex --scope user --pin ff5c62ae51fdd02aae257072afc2df7a2637fd51"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent codex --scope user --pin 8a49baaa3cc323792c290921abb25a98d00a94de"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10262,7 +10262,7 @@
           {
             "title": "Copy it yourself into ~/.agents/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout ff5c62ae51fdd02aae257072afc2df7a2637fd51\nmkdir -p ~/.agents/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.agents/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 8a49baaa3cc323792c290921abb25a98d00a94de\nmkdir -p ~/.agents/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.agents/skills/od-feature-intake"
           }
         ]
       },
@@ -10273,7 +10273,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent cursor --scope user --pin ff5c62ae51fdd02aae257072afc2df7a2637fd51"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent cursor --scope user --pin 8a49baaa3cc323792c290921abb25a98d00a94de"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10283,7 +10283,7 @@
           {
             "title": "Copy it yourself into ~/.cursor/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout ff5c62ae51fdd02aae257072afc2df7a2637fd51\nmkdir -p ~/.cursor/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.cursor/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 8a49baaa3cc323792c290921abb25a98d00a94de\nmkdir -p ~/.cursor/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.cursor/skills/od-feature-intake"
           }
         ]
       },
@@ -10294,7 +10294,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent github-copilot --scope user --pin ff5c62ae51fdd02aae257072afc2df7a2637fd51"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent github-copilot --scope user --pin 8a49baaa3cc323792c290921abb25a98d00a94de"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10304,7 +10304,7 @@
           {
             "title": "Copy it yourself into ~/.copilot/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout ff5c62ae51fdd02aae257072afc2df7a2637fd51\nmkdir -p ~/.copilot/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.copilot/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 8a49baaa3cc323792c290921abb25a98d00a94de\nmkdir -p ~/.copilot/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.copilot/skills/od-feature-intake"
           }
         ]
       },
@@ -10320,7 +10320,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent gemini-cli --scope user --pin ff5c62ae51fdd02aae257072afc2df7a2637fd51"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent gemini-cli --scope user --pin 8a49baaa3cc323792c290921abb25a98d00a94de"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10330,7 +10330,7 @@
           {
             "title": "Copy it yourself into ~/.gemini/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout ff5c62ae51fdd02aae257072afc2df7a2637fd51\nmkdir -p ~/.gemini/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.gemini/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 8a49baaa3cc323792c290921abb25a98d00a94de\nmkdir -p ~/.gemini/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.gemini/skills/od-feature-intake"
           }
         ]
       },
@@ -10341,7 +10341,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": "Installs od-feature-intake. Use another skill name from the list to install a different one.",
-            "code": "gh skill install nexu-io/opentv od-feature-intake --agent opencode --scope user --pin ff5c62ae51fdd02aae257072afc2df7a2637fd51"
+            "code": "gh skill install nexu-io/opentv od-feature-intake --agent opencode --scope user --pin 8a49baaa3cc323792c290921abb25a98d00a94de"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10351,7 +10351,7 @@
           {
             "title": "Copy it yourself into ~/.config/opencode/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout ff5c62ae51fdd02aae257072afc2df7a2637fd51\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.config/opencode/skills/od-feature-intake"
+            "code": "git clone https://github.com/nexu-io/opentv.git skill-src\ngit -C skill-src checkout 8a49baaa3cc323792c290921abb25a98d00a94de\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/.agents/skills/od-feature-intake ~/.config/opencode/skills/od-feature-intake"
           }
         ]
       },
@@ -10632,8 +10632,8 @@
   },
   "everyinfra/seo-skills": {
     "v": 4,
-    "pushed_at": "2026-12-29T08:16:38Z",
-    "sha": "4bd8646ccef21e8f7c782635a8d47c9015c3bc0e",
+    "pushed_at": "2026-12-30T07:51:52Z",
+    "sha": "3f3550ff66abc85b3167718d8a5ed9de855e8310",
     "compat": {
       "claude": {
         "status": "ready",
@@ -10700,7 +10700,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install everyinfra/seo-skills seo-suite --agent claude-code --scope user --pin 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e"
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent claude-code --scope user --pin 3f3550ff66abc85b3167718d8a5ed9de855e8310"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10710,7 +10710,7 @@
           {
             "title": "Copy it yourself into ~/.claude/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/seo-suite ~/.claude/skills/seo-suite"
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 3f3550ff66abc85b3167718d8a5ed9de855e8310\nmkdir -p ~/.claude/skills\ncp -r skill-src/skills/seo-suite ~/.claude/skills/seo-suite"
           }
         ]
       },
@@ -10721,7 +10721,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install everyinfra/seo-skills seo-suite --agent codex --scope user --pin 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e"
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent codex --scope user --pin 3f3550ff66abc85b3167718d8a5ed9de855e8310"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10731,7 +10731,7 @@
           {
             "title": "Copy it yourself into ~/.agents/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/seo-suite ~/.agents/skills/seo-suite"
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 3f3550ff66abc85b3167718d8a5ed9de855e8310\nmkdir -p ~/.agents/skills\ncp -r skill-src/skills/seo-suite ~/.agents/skills/seo-suite"
           }
         ]
       },
@@ -10742,7 +10742,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install everyinfra/seo-skills seo-suite --agent cursor --scope user --pin 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e"
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent cursor --scope user --pin 3f3550ff66abc85b3167718d8a5ed9de855e8310"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10752,7 +10752,7 @@
           {
             "title": "Copy it yourself into ~/.cursor/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/seo-suite ~/.cursor/skills/seo-suite"
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 3f3550ff66abc85b3167718d8a5ed9de855e8310\nmkdir -p ~/.cursor/skills\ncp -r skill-src/skills/seo-suite ~/.cursor/skills/seo-suite"
           }
         ]
       },
@@ -10763,7 +10763,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install everyinfra/seo-skills seo-suite --agent github-copilot --scope user --pin 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e"
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent github-copilot --scope user --pin 3f3550ff66abc85b3167718d8a5ed9de855e8310"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10773,7 +10773,7 @@
           {
             "title": "Copy it yourself into ~/.copilot/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/seo-suite ~/.copilot/skills/seo-suite"
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 3f3550ff66abc85b3167718d8a5ed9de855e8310\nmkdir -p ~/.copilot/skills\ncp -r skill-src/skills/seo-suite ~/.copilot/skills/seo-suite"
           }
         ]
       },
@@ -10789,7 +10789,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install everyinfra/seo-skills seo-suite --agent gemini-cli --scope user --pin 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e"
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent gemini-cli --scope user --pin 3f3550ff66abc85b3167718d8a5ed9de855e8310"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10799,7 +10799,7 @@
           {
             "title": "Copy it yourself into ~/.gemini/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/seo-suite ~/.gemini/skills/seo-suite"
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 3f3550ff66abc85b3167718d8a5ed9de855e8310\nmkdir -p ~/.gemini/skills\ncp -r skill-src/skills/seo-suite ~/.gemini/skills/seo-suite"
           }
         ]
       },
@@ -10810,7 +10810,7 @@
           {
             "title": "GitHub CLI (made by GitHub)",
             "note": null,
-            "code": "gh skill install everyinfra/seo-skills seo-suite --agent opencode --scope user --pin 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e"
+            "code": "gh skill install everyinfra/seo-skills seo-suite --agent opencode --scope user --pin 3f3550ff66abc85b3167718d8a5ed9de855e8310"
           },
           {
             "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
@@ -10820,7 +10820,7 @@
           {
             "title": "Copy it yourself into ~/.config/opencode/skills",
             "note": "Pinned to the exact version we checked. Open a new session afterwards.",
-            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 4bd8646ccef21e8f7c782635a8d47c9015c3bc0e\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/seo-suite ~/.config/opencode/skills/seo-suite"
+            "code": "git clone https://github.com/everyinfra/seo-skills.git skill-src\ngit -C skill-src checkout 3f3550ff66abc85b3167718d8a5ed9de855e8310\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/skills/seo-suite ~/.config/opencode/skills/seo-suite"
           }
         ]
       },
@@ -12078,5 +12078,232 @@
         "/plugin install stringer@stringers"
       ]
     }
+  },
+  "openartifactsai/open-artifacts": {
+    "v": 4,
+    "pushed_at": "2026-12-30T08:15:06Z",
+    "sha": "27d043522c2b744b7e05c6106094a76717a1e9fa",
+    "compat": {
+      "claude": {
+        "status": "ready",
+        "checked": 12,
+        "fails": []
+      },
+      "codex": {
+        "status": "partial",
+        "checked": 12,
+        "fails": [
+          "note-kit: needs a name; needs a description"
+        ]
+      },
+      "cursor": {
+        "status": "partial",
+        "checked": 12,
+        "fails": [
+          "note-kit: needs a name; needs a description"
+        ]
+      },
+      "copilot": {
+        "status": "partial",
+        "checked": 12,
+        "fails": [
+          "note-kit: needs a description"
+        ]
+      },
+      "opencode": {
+        "status": "partial",
+        "checked": 12,
+        "fails": [
+          "note-kit: needs a description, or the agent never sees it"
+        ]
+      },
+      "claudeai": {
+        "status": "partial",
+        "checked": 12,
+        "fails": [
+          "docs: needs a description of at most 1,024 characters",
+          "note-kit: needs a name; needs a description of at most 1,024 characters"
+        ]
+      },
+      "gemini": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      },
+      "windsurf": {
+        "status": "unchecked",
+        "checked": 0,
+        "fails": []
+      }
+    },
+    "files": {
+      "total": 211,
+      "scripts": [
+        "artifact-types/motion/tools/local-video.mjs",
+        "artifact-types/page/reference/capabilities.d.ts",
+        "skills/open-artifacts/scripts/open-artifact.mjs",
+        "skills/open-artifacts/scripts/open-artifacts.mjs"
+      ],
+      "script_count": 4
+    },
+    "repo": "open-artifacts",
+    "skill": "data",
+    "install": {
+      "claude": {
+        "label": "Claude Code",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs data. Use another skill name from the list to install a different one.",
+            "code": "gh skill install openartifactsai/open-artifacts data --agent claude-code --scope user --pin 27d043522c2b744b7e05c6106094a76717a1e9fa"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 19 skills. Use --skill <name> for one.",
+            "code": "npx skills add openartifactsai/open-artifacts -a claude-code -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.claude/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/openartifactsai/open-artifacts.git skill-src\ngit -C skill-src checkout 27d043522c2b744b7e05c6106094a76717a1e9fa\nmkdir -p ~/.claude/skills\ncp -r skill-src/artifact-types/data ~/.claude/skills/data"
+          }
+        ]
+      },
+      "codex": {
+        "label": "Codex",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs data. Use another skill name from the list to install a different one.",
+            "code": "gh skill install openartifactsai/open-artifacts data --agent codex --scope user --pin 27d043522c2b744b7e05c6106094a76717a1e9fa"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 19 skills. Use --skill <name> for one.",
+            "code": "npx skills add openartifactsai/open-artifacts -a codex -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.agents/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/openartifactsai/open-artifacts.git skill-src\ngit -C skill-src checkout 27d043522c2b744b7e05c6106094a76717a1e9fa\nmkdir -p ~/.agents/skills\ncp -r skill-src/artifact-types/data ~/.agents/skills/data"
+          }
+        ]
+      },
+      "cursor": {
+        "label": "Cursor",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs data. Use another skill name from the list to install a different one.",
+            "code": "gh skill install openartifactsai/open-artifacts data --agent cursor --scope user --pin 27d043522c2b744b7e05c6106094a76717a1e9fa"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 19 skills. Use --skill <name> for one.",
+            "code": "npx skills add openartifactsai/open-artifacts -a cursor -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.cursor/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/openartifactsai/open-artifacts.git skill-src\ngit -C skill-src checkout 27d043522c2b744b7e05c6106094a76717a1e9fa\nmkdir -p ~/.cursor/skills\ncp -r skill-src/artifact-types/data ~/.cursor/skills/data"
+          }
+        ]
+      },
+      "copilot": {
+        "label": "GitHub Copilot",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs data. Use another skill name from the list to install a different one.",
+            "code": "gh skill install openartifactsai/open-artifacts data --agent github-copilot --scope user --pin 27d043522c2b744b7e05c6106094a76717a1e9fa"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 19 skills. Use --skill <name> for one.",
+            "code": "npx skills add openartifactsai/open-artifacts -a github-copilot -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.copilot/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/openartifactsai/open-artifacts.git skill-src\ngit -C skill-src checkout 27d043522c2b744b7e05c6106094a76717a1e9fa\nmkdir -p ~/.copilot/skills\ncp -r skill-src/artifact-types/data ~/.copilot/skills/data"
+          }
+        ]
+      },
+      "gemini": {
+        "label": "Gemini CLI",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Gemini CLI (built in)",
+            "note": null,
+            "code": "gemini skills install https://github.com/openartifactsai/open-artifacts.git --scope user --path artifact-types/data"
+          },
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs data. Use another skill name from the list to install a different one.",
+            "code": "gh skill install openartifactsai/open-artifacts data --agent gemini-cli --scope user --pin 27d043522c2b744b7e05c6106094a76717a1e9fa"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 19 skills. Use --skill <name> for one.",
+            "code": "npx skills add openartifactsai/open-artifacts -a gemini-cli -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.gemini/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/openartifactsai/open-artifacts.git skill-src\ngit -C skill-src checkout 27d043522c2b744b7e05c6106094a76717a1e9fa\nmkdir -p ~/.gemini/skills\ncp -r skill-src/artifact-types/data ~/.gemini/skills/data"
+          }
+        ]
+      },
+      "opencode": {
+        "label": "OpenCode",
+        "verified": true,
+        "methods": [
+          {
+            "title": "GitHub CLI (made by GitHub)",
+            "note": "Installs data. Use another skill name from the list to install a different one.",
+            "code": "gh skill install openartifactsai/open-artifacts data --agent opencode --scope user --pin 27d043522c2b744b7e05c6106094a76717a1e9fa"
+          },
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 19 skills. Use --skill <name> for one.",
+            "code": "npx skills add openartifactsai/open-artifacts -a opencode -g --all"
+          },
+          {
+            "title": "Copy it yourself into ~/.config/opencode/skills",
+            "note": "Pinned to the exact version we checked. Open a new session afterwards.",
+            "code": "git clone https://github.com/openartifactsai/open-artifacts.git skill-src\ngit -C skill-src checkout 27d043522c2b744b7e05c6106094a76717a1e9fa\nmkdir -p ~/.config/opencode/skills\ncp -r skill-src/artifact-types/data ~/.config/opencode/skills/data"
+          }
+        ]
+      },
+      "windsurf": {
+        "label": "Windsurf",
+        "verified": false,
+        "methods": [
+          {
+            "title": "npx skills (third-party installer, needs Node 22.20 or newer)",
+            "note": "Installs all 19 skills. Use --skill <name> for one.",
+            "code": "npx skills add openartifactsai/open-artifacts -a windsurf -g --all"
+          }
+        ]
+      },
+      "claudeai": {
+        "label": "Claude.ai (website)",
+        "verified": true,
+        "methods": [
+          {
+            "title": "Upload as a zip",
+            "note": "Zip the skill folder so the folder itself is at the top of the zip, then upload it in Customize > Skills. Code execution must be on. Skills you upload here do not sync to Claude Code.",
+            "code": null
+          }
+        ]
+      }
+    },
+    "guide": [],
+    "marketplace": null
   }
 }
